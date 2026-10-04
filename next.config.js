@@ -35,8 +35,10 @@ const nextConfig = {
     ]
   },
   images: {
+    // Suzeno sa '**' (svi hostovi = otvoren image-proxy) na stvarno koriscen host.
+    // Ako novi post koristi sliku sa drugog hosta, dodati ga ovde.
     remotePatterns: [
-      { protocol: 'https', hostname: '**' }
+      { protocol: 'https', hostname: 'images.pexels.com' }
     ]
   }
 }
