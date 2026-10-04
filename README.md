@@ -200,6 +200,23 @@ Trenutno stanje:
 
 ---
 
+## Bezbednost i odrzavanje
+
+**Poslednje azuriranje:** 2026-10-04 (isti standard kao petkovicsolutions.com / noorbeauty.rs)
+
+- **5 bezbednosnih HTTP headera** u `next.config.js` — HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy. Ne menjaju izgled ni rad. (Pre ovoga securityheaders.com je davao ocenu **D**.)
+- **`/api/subscribe` ocvrsnut** — validacija emaila, limit duzine, **rate-limit** (5/10min po IP), **honeypot** (skriveno `company` polje u formi), i sklonjeni debug logovi koji su curili PII (pun Brevo odgovor). Ranije je endpoint bio otvoren za spam/zloupotrebu Brevo kvote.
+- **`next` 15.5.14 → 15.5.27** (preko `npm audit fix`) — gasi **KRITICNU** ranjivost + postcss/sharp/ostalo. Patch unutar 15.x, bez breaking promena.
+- **Rezultat: ranjivosti 13 → 7.**
+
+Preostalih 7 su **svesno ostavljene** — build-alati (`braces`/tailwind + `postcss`/next); jedini „fix" je breaking **Tailwind 4 / Next 16**, sto se radi namerno kasnije, ne kao hitna zakrpa.
+
+Tajne: `BREVO_API_KEY` + `BREVO_LIST_ID` su u `.env.local` (lokalno) i na Vercelu; `.env*` je u `.gitignore`. **Posle deploya:** proveriti `cannonculture.com` na securityheaders.com (cilj A).
+
+> Napomena (nije bezbednost, za kasnije): `images.remotePatterns` dozvoljava `hostname: '**'` (sve hostove) — moze da se suzi na stvarne izvore slika; i `arsenal-blog-final.zip` stoji trackovan u gitu kao visak.
+
+---
+
 ## Projektna dokumentacija
 
 Za nastavak rada obavezno gledati i ove fajlove:

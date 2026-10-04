@@ -12,6 +12,7 @@ export default function SubscribeForm({ locale = 'sr' }: Props) {
   const copy = ui.subscribe
 
   const [email, setEmail] = useState('')
+  const [company, setCompany] = useState('') // honeypot: ostaje prazno kod ljudi
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
 
   async function handleSubmit(e: React.FormEvent) {
@@ -22,7 +23,7 @@ export default function SubscribeForm({ locale = 'sr' }: Props) {
       const res = await fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, company }),
       })
       setStatus(res.ok ? 'success' : 'error')
     } catch {
@@ -58,6 +59,17 @@ export default function SubscribeForm({ locale = 'sr' }: Props) {
         </p>
       ) : (
         <form onSubmit={handleSubmit} style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
+          {/* Honeypot: skriveno od ljudi (botovi ga popune). Ne menja izgled. */}
+          <input
+            type="text"
+            name="company"
+            value={company}
+            onChange={(e) => setCompany(e.target.value)}
+            tabIndex={-1}
+            autoComplete="off"
+            aria-hidden="true"
+            style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }}
+          />
           <input
             type="email"
             required
