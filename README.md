@@ -213,6 +213,19 @@ Preostalih 7 su **svesno ostavljene** — build-alati (`braces`/tailwind + `post
 
 Tajne: `BREVO_API_KEY` + `BREVO_LIST_ID` su u `.env.local` (lokalno) i na Vercelu; `.env*` je u `.gitignore`. **Posle deploya:** proveriti `cannonculture.com` na securityheaders.com (cilj A).
 
+### Brevo kljuc i keep-alive cron
+
+Brevo API kljuc **istice posle 90 dana bez koriscenja** (i na datum isteka, za `vercel-prod-2` to je 2027-12-02). Stari `vercel-prod` kljuc je tako tiho umro krajem jula 2026 i subscribe forma je mesecima vracala gresku.
+
+- `vercel.json` registruje Vercel cron koji svakog ponedeljka u 08:00 UTC zove `/api/cron/brevo-keepalive`.
+- Ruta samo **cita** listu `BREVO_LIST_ID` (ne upisuje, ne salje) i time drzi kljuc aktivnim.
+- Zasticena je sa `CRON_SECRET` env varijablom na Vercelu (Vercel sam salje `Authorization: Bearer <CRON_SECRET>`).
+- Kljuc je **Restricted** sa dozvolom **Contacts: All** (Brevo za Contacts nudi samo None/Read/All; sa `Read` subscribe vraca 403). Sve ostalo `None`.
+- U Brevo → Security → Authorized IPs blokiranje je **deaktivirano za API kljuceve**. Vercel nema fiksnu IP adresu, pa bi sa blokadom svaki poziv dobio 401 ("unrecognised IP address").
+- Kad nesto pukne, `[subscribe]` i `[brevo-keepalive]` logovi upisuju status i Brevo `code`: 401 = kljuc istekao ili IP blokiran, 403 = fali dozvola, 429 = nas rate-limit.
+- Ako kljuc ipak prestane da radi, u Vercel → Logs se pojavi `BREVO KEY NOT WORKING`, a u Vercel → Settings → Cron Jobs se vidi neuspesan poziv.
+- `next.config.js` redirect apex → www izuzima `/api/cron/*`, jer Vercel cron ne prati redirect-e.
+
 > Napomena (nije bezbednost, za kasnije): `images.remotePatterns` dozvoljava `hostname: '**'` (sve hostove) — moze da se suzi na stvarne izvore slika; i `arsenal-blog-final.zip` stoji trackovan u gitu kao visak.
 
 ---

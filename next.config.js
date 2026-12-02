@@ -22,7 +22,9 @@ const nextConfig = {
   async redirects() {
     return [
       {
-        source: '/:path*',
+        // /api/cron/* je izuzet: Vercel cron ne prati redirect-e, pa bi 308
+        // znacio da keep-alive nikad ne stigne do Brevo-a.
+        source: '/:path((?!api/cron/).*)',
         has: [
           {
             type: 'host',

@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-02
+
+### Subscribe / Newsletter
+- Otkriveno da subscribe ne radi od kraja jula 2026: Brevo je deaktivirao kljuc `vercel-prod` posle 90 dana bez koriscenja (poslednje koriscenje 2026-04-28).
+- Napravljen novi kljuc `vercel-prod-2` (Restricted, Contacts: All); sa `Read` je Brevo vracao 403.
+- U Brevo Security → Authorized IPs deaktivirano blokiranje nepoznatih IP adresa za API kljuceve (Vercel pozivi su dobijali 401).
+- Subscribe potvrdjen na produkciji: lista #3 sa 9 na 10 kontakata.
+- Logovi subscribe/keep-alive rute sad upisuju i Brevo `code` greske (bez PII).
+- Dodat nedeljni Vercel cron `/api/cron/brevo-keepalive` (`vercel.json`) koji cita listu i drzi kljuc aktivnim; zasticen sa `CRON_SECRET`.
+- Apex → www redirect u `next.config.js` izuzima `/api/cron/*`.
+
 ## 2026-05-24
 - Dodat novi kratki Arsenal preview tekst `najzad-samo-fudbal-poslednji-mec-bez-grca-i-racunice` u SR/EN/DE varijanti, kao rasterecen uvod u poslednji ligaski mec posle osvajanja titule.
 - Dodat novi Arsenal post-match tekst `kraj-sezone-sa-pobedom-pehar-je-najzad-kuci` u SR/EN/DE varijanti, kao zavrsni ligaski report posle pobede nad Crystal Palaceom i podizanja pehara.
@@ -133,3 +144,6 @@
 ## 2026-09-06
 - Dodat novi Arsenal match report `arsenal-chelsea-preokret-tri-od-tri` u SR/EN/DE meta varijanti, posle pobede od 2:1 nad Chelseajem na Emirejtsu.
 - Dodat lokalni, optimizovan cover Kaija Havertza iz Wikimedia Commons, uz propisanu CC BY-SA 4.0 atribuciju u clanku.
+- Dodati puni EN i DE prevodi tela clanka rsenal-chelsea-preokret-tri-od-tri, tako da lokalizovane blog rute vise ne prikazuju srpski fallback za ovaj post.
+- Dodat novi Arsenal post-match tekst rsenal-napoli-odegaard-maradona-tri-boda u punoj SR/EN/DE verziji, posle pobede od 1:0 nad Napolijem na stadionu Diego Armando Maradona.
+- Dodat lokalni, optimizovan CC0 cover stadiona Diego Armando Maradona iz Wikimedia Commons.

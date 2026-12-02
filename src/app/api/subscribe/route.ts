@@ -89,7 +89,10 @@ export async function POST(req: Request) {
   })
 
   if (!res.ok) {
-    console.error('[subscribe] Brevo rejected request — status:', res.status)
+    // Samo Brevo `code` (npr. permission_denied, unauthorized), bez punog
+    // odgovora, da u logove ne procuri email ili drugi PII.
+    const err = (await res.json().catch(() => null)) as { code?: unknown } | null
+    console.error('[subscribe] Brevo rejected request — status:', res.status, 'code:', String(err?.code ?? 'unknown'))
     return NextResponse.json({ error: 'Subscription failed' }, { status: 502 })
   }
 
