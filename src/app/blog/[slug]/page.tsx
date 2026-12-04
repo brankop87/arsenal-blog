@@ -5,6 +5,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import PostCard from '@/components/PostCard'
 import SubscribeForm from '@/components/SubscribeForm'
+import InstagramPostEmbed from '@/components/InstagramPostEmbed'
 import { format } from 'date-fns'
 import { sr } from 'date-fns/locale'
 import type { Metadata } from 'next'
@@ -99,6 +100,7 @@ export default async function BlogPostPage({ params }: Props) {
                   {post.excerpt}
                 </p>
               </div>
+              <InstagramPostEmbed postId={post.instagramPostId} />
               <div className="article-body" dangerouslySetInnerHTML={{ __html: post.contentHtml }} />
               <SubscribeForm locale="sr" />
             </article>
@@ -119,7 +121,7 @@ export default async function BlogPostPage({ params }: Props) {
                   </div>
                   <div>
                     <div style={{ fontFamily: "'Barlow Condensed',sans-serif", fontSize: '0.64rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.34)', marginBottom: '0.2rem' }}>Vizual</div>
-                    <div style={{ color: '#fff', fontSize: '1rem' }}>{post.coverImage ? 'Fotografija' : 'Branded cover fallback'}</div>
+                    <div style={{ color: '#fff', fontSize: '1rem' }}>{post.coverImage ? 'Fotografija' : post.instagramPostId ? 'Instagram objava' : 'Branded cover fallback'}</div>
                   </div>
                 </div>
               </div>
