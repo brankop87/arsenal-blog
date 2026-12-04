@@ -7,7 +7,7 @@ import PostCard from '@/components/PostCard'
 import SubscribeForm from '@/components/SubscribeForm'
 import InstagramPostEmbed from '@/components/InstagramPostEmbed'
 import { format } from 'date-fns'
-import { sr } from 'date-fns/locale'
+import { srLatn } from 'date-fns/locale'
 import type { Metadata } from 'next'
 
 type Props = { params: Promise<{ slug: string }> }
@@ -47,7 +47,7 @@ export default async function BlogPostPage({ params }: Props) {
 
   let dateFormatted = post.date
   try {
-    dateFormatted = format(new Date(post.date), 'd. MMMM yyyy.', { locale: sr })
+    dateFormatted = format(new Date(post.date), 'd. MMMM yyyy.', { locale: srLatn })
   } catch {}
 
   const heroBackground = post.coverImage

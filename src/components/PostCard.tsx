@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { format } from 'date-fns'
-import { de, enUS, sr } from 'date-fns/locale'
+import { de, enUS, srLatn } from 'date-fns/locale'
 import { PostMeta } from '@/lib/posts'
 import { getCategoryLabel } from '@/lib/categories'
 import { getCategoryTheme, getFallbackCoverBackground } from '@/lib/postTheme'
@@ -11,7 +11,7 @@ type Props = { post: PostMeta; size?: 'large' | 'medium' | 'small'; locale?: Loc
 
 function formatDate(date: string, locale: Locale) {
   try {
-    const dateLocale = locale === 'de' ? de : locale === 'en' ? enUS : sr
+    const dateLocale = locale === 'de' ? de : locale === 'en' ? enUS : srLatn
     const pattern = locale === 'en' ? 'MMMM d, yyyy' : 'd. MMMM yyyy.'
 
     return format(new Date(date), pattern, {
@@ -22,7 +22,9 @@ function formatDate(date: string, locale: Locale) {
   }
 }
 
-function CoverArt({ post, compact = false }: { post: PostMeta; compact?: boolean }) {
+// plain: bez potpisa "Matchday / The Cannon" pri dnu. Velika kartica ima svoj tekst
+// preko donje polovine, pa bi se potpis preklapao sa datumom.
+function CoverArt({ post, compact = false, plain = false }: { post: PostMeta; compact?: boolean; plain?: boolean }) {
   const theme = getCategoryTheme(post.category)
   const hasImage = Boolean(post.coverImage)
 
@@ -36,7 +38,7 @@ function CoverArt({ post, compact = false }: { post: PostMeta; compact?: boolean
           : getFallbackCoverBackground(post.category),
       }}
     >
-      {!hasImage && (
+      {!hasImage && !plain && (
         <>
           <div
             style={{
@@ -113,7 +115,7 @@ export default function PostCard({ post, size = 'medium', locale = 'sr' }: Props
             boxShadow: '0 28px 70px rgba(0,0,0,0.35)',
           }}
         >
-          <CoverArt post={post} />
+          <CoverArt post={post} plain />
           <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(180deg, transparent 0%, rgba(7,7,7,0.18) 30%, rgba(7,7,7,0.94) 100%)` }} />
           <div style={{ position: 'absolute', top: '1.5rem', left: '1.5rem', right: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             <span
