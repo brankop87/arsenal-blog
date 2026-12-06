@@ -10,8 +10,6 @@ publishedAt: "2026-12-06T21:00:00+01:00"
 category: utakmice
 featured: true
 coverImage: ""
-instagramPostId: "DgniyfYj1Ek"
-instagramAccount: "Arsenala"
 ---
 
 Opet remi. I opet onaj isti osećaj posle poslednjeg zvižduka — da se Arsenal traži, a ne pronalazi. Totenhem 1:1, peti nerešen meč zaredom u svim takmičenjima, i bod koji smo morali da otimamo umesto da ga podignemo kao nešto što nam pripada. Nešto ovoj ekipi fali. To je očigledno. Možda protivnici ulaze jače u duele znajući da igraju protiv šampiona i da je ovo utakmica sezone za njih. Možda je stvar u nama. Šta god da je u pitanju, rešenje mora da pronađe Arteta.
@@ -33,7 +31,5 @@ Arteta posle meča nije glumio zadovoljstvo. [Rekao je](https://sports.yahoo.com
 Nije izgubljeno, i to je dobro. Vratili smo se, kao što to ova ekipa uvek uradi. Samo, mora bolje. A predaha praktično nema: već u sredu, 9. decembra, u 21 čas po našem vremenu, na Emirejts u šestom kolu Lige šampiona dolazi Real Madrid. Bolja prilika da se prekine niz remija ne postoji. Ni veći test.
 
 Na vrhu smo. Još nismo pronašli sebe. U sredu je vreme. COYG.
-
-_Fotografija: objava [Arsenala na Instagramu](https://www.instagram.com/p/DgniyfYj1Ek/) posle derbija, prikazana preko ugrađenog Instagram prikaza._
 
 _Autor: B._
