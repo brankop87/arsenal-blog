@@ -40,6 +40,7 @@ export type PostMeta = {
   category: Category
   coverImage: string
   instagramPostId?: string
+  instagramAccount?: string
   featured: boolean
 }
 
@@ -69,6 +70,7 @@ export function getAllPosts(): PostMeta[] {
         category: data.category ?? 'vesti',
         coverImage: data.coverImage ?? '',
         instagramPostId: data.instagramPostId ?? '',
+        instagramAccount: data.instagramAccount ?? '',
         featured: data.featured ?? false,
       } satisfies PostMeta,
       modifiedAt: fs.statSync(filepath).mtimeMs,
@@ -114,6 +116,7 @@ export async function getPostBySlug(slug: string): Promise<Post | null> {
     category: data.category ?? 'vesti',
     coverImage: data.coverImage ?? '',
     instagramPostId: data.instagramPostId ?? '',
+    instagramAccount: data.instagramAccount ?? '',
     featured: data.featured ?? false,
     contentHtml,
   }

@@ -100,7 +100,7 @@ export default async function BlogPostPage({ params }: Props) {
                   {post.excerpt}
                 </p>
               </div>
-              <InstagramPostEmbed postId={post.instagramPostId} />
+              <InstagramPostEmbed postId={post.instagramPostId} account={post.instagramAccount} />
               <div className="article-body" dangerouslySetInnerHTML={{ __html: post.contentHtml }} />
               <SubscribeForm locale="sr" />
             </article>
