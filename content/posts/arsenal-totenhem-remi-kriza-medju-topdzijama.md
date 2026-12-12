@@ -1,6 +1,6 @@
 ---
 title: "Kriza među Topdžijama: peti remi zaredom i Arsenal koji traži sebe"
-excerpt: "Kudus je akrobatikom poveo Totenhem, Gabrijel glavom posle Rajsovog slobodnjaka spasao bod. Siti je posrnuo, Liverpul izgubio, a mi nismo iskoristili. Madueke mlak, Haverc nežan, Douman opasan — a u sredu na Emirejts dolazi Real."
+excerpt: "Kudus je akrobatikom poveo Totenhem, Gabrijel glavom posle Rajsovog slobodnjaka spasao bod. Siti je posrnuo, Liverpul izgubio, a mi nismo iskoristili. Madueke mlak, Haverc nežan, Dauman opasan — a u sredu na Emirejts dolazi Real."
 titleEn: "Crisis among the Gunners: a fifth straight draw and an Arsenal searching for itself"
 excerptEn: "Kudus put Spurs ahead with an acrobatic finish before Gabriel headed in Rice's free-kick to rescue a point. City slipped, Liverpool lost, and Arsenal failed to take advantage. Real Madrid come to the Emirates on Wednesday."
 titleDe: "Krise bei den Gunners: das fünfte Remis in Folge und ein Arsenal auf der Suche nach sich selbst"
@@ -24,7 +24,7 @@ Na krilima je ista slika kao i prethodnih nedelja. Madueke je ponovo bio mlak �
 
 Razlika se osetila kada je Arteta u 62. minutu napravio trostruku izmenu i uveo Đokeresa, Merina i Inkapijea. Đokeres je ubrzo naterao Kinskog na odbranu, ali još važnije — doneo je ono čega do tada nije bilo: napadača koji gura štopere, traži kontakt i ne odustaje od lopte. Po meni je baš on bio igrač koji je doneo titulu, i sada je čovek koji može da trgne ovaj Arsenal. Kakav god da mu je dan, mora da bude na terenu.
 
-A onda je u 70. minutu umesto Maduekea ušao Maks Douman, i odjednom su lopte koje je dirao izgledale opasnije. Njegov rad u Totenhemovom šesnaestercu otvorio je situaciju iz koje je Đokeres šutirao na Kinskog. Šesnaest mu je godina i niko ne traži da na njega natovarimo sezonu. Ali kad dete na derbiju deluje odlučnije od krila koje je tu da pravi razliku, to je poruka. Mora se koristiti, makar i u dozama.
+A onda je u 70. minutu umesto Maduekea ušao Maks Dauman, i odjednom su lopte koje je dirao izgledale opasnije. Njegov rad u Totenhemovom šesnaestercu otvorio je situaciju iz koje je Đokeres šutirao na Kinskog. Šesnaest mu je godina i niko ne traži da na njega natovarimo sezonu. Ali kad dete na derbiju deluje odlučnije od krila koje je tu da pravi razliku, to je poruka. Mora se koristiti, makar i u dozama.
 
 Arteta posle meča nije glumio zadovoljstvo. [Rekao je](https://sports.yahoo.com/soccer/articles/lost-one-game-arteta-responds-193400998.html) da su se spremali za tri boda i da se po licima igrača vidi da ne slave bod. Priznao je i ono što smo svi gledali — da je ekipi falilo pretnje, posebno kroz pojedine pozicije. Ali je odmah podsetio i na drugu stranu priče: od Community Shielda u avgustu Arsenal je izgubio samo jednu utakmicu. „Recite mi koja je ekipa u Evropi to uradila?“ Ima tu istine, ovo nije ekipa u raspadu. Ali niz bez poraza nije isto što i niz pobeda, a pet remija zaredom ne može da se objasni samo time da je svima postalo teže da pobede.
 

@@ -1,6 +1,6 @@
 ---
 title: "Od ludila do rutine: Raya i Bruno u Sanderlendu, Dowman u Ipsvicu"
-excerpt: "Arsenal je najpre preziveo surovi test Sanderlenda za 2:0, a zatim sa mnogo rotacije prosao Ipsvic 4:2. Raya, Bruno Gimarais i 16-godisnji Maks Douman obelezili su dva potpuno razlicita vecera."
+excerpt: "Arsenal je najpre preziveo surovi test Sanderlenda za 2:0, a zatim sa mnogo rotacije prosao Ipsvic 4:2. Raya, Bruno Gimarais i 16-godisnji Maks Dauman obelezili su dva potpuno razlicita vecera."
 titleEn: "From chaos to control: Raya and Bruno at Sunderland, Dowman at Ipswich"
 excerptEn: "Arsenal first survived Sunderland's brutal test with a 2-0 win, then beat Ipswich 4-2 after heavy rotation. Raya, Bruno Guimaraes and 16-year-old Max Dowman defined two very different nights."
 titleDe: "Vom Chaos zur Kontrolle: Raya und Bruno in Sunderland, Dowman in Ipswich"
@@ -28,15 +28,15 @@ Do kraja nije bilo opustanja. Sanderlend je nastavio da baca duge lopte, da gura
 
 ## Ipsvic: kada dete izlomi utakmicu
 
-Portman Road je doneo potpuno drugu pricu. Arteta je promenio devet igraca, dao mladima prostor, a onda je 16-godisnji Maks Douman uradio ono sto ne bi trebalo da bude normalno za nekoga njegovih godina. U sedmom minutu je uzeo loptu, krenuo na odbranu, razmenio dodavanje sa Ezeom, poslao cuvara na travu i pogodio. Nije izgledalo kao klinac koji dobija sansu. Izgledalo je kao igrac koji zna da mu teren pripada.
+Portman Road je doneo potpuno drugu pricu. Arteta je promenio devet igraca, dao mladima prostor, a onda je 16-godisnji Maks Dauman uradio ono sto ne bi trebalo da bude normalno za nekoga njegovih godina. U sedmom minutu je uzeo loptu, krenuo na odbranu, razmenio dodavanje sa Ezeom, poslao cuvara na travu i pogodio. Nije izgledalo kao klinac koji dobija sansu. Izgledalo je kao igrac koji zna da mu teren pripada.
 
-Noni Madueke je povisio na 2:0, a Douman je odmah po povratku iz svlacionice dao i drugi gol, ovog puta posle Zubimendijeve asistencije. Merino je zatim dodao cetvrti. Cetiri gola, prolaz dalje i dovoljno materijala da se o Doumanu prica danima. I zasluzeno. Ne zato sto treba od njega praviti mesiju posle jednog meca, vec zato sto ima 16 godina, a odbrane lomi bez straha i bez ikakve potrebe da se sakrije.
+Noni Madueke je povisio na 2:0, a Dauman je odmah po povratku iz svlacionice dao i drugi gol, ovog puta posle Zubimendijeve asistencije. Merino je zatim dodao cetvrti. Cetiri gola, prolaz dalje i dovoljno materijala da se o Daumanu prica danima. I zasluzeno. Ne zato sto treba od njega praviti mesiju posle jednog meca, vec zato sto ima 16 godina, a odbrane lomi bez straha i bez ikakve potrebe da se sakrije.
 
-Ipsvic je na kraju postigao dva gola i malo ulepsao semafor. Tu se videlo ono sto se cesto desi kada je sastav izmesan, kada momci dobiju neuobicajene uloge i kada se ritam raspadne kroz izmene. Zubimendi je radio i bekovski posao, pokrivao gde je trebalo i bio deo akcije za Doumanov drugi gol. Mozda nije svaka situacija pozadi bila cista, ali tesko je traziti dlaku u jajetu od igraca koji pokriva pola terena da bi tim mogao da odmori druge.
+Ipsvic je na kraju postigao dva gola i malo ulepsao semafor. Tu se videlo ono sto se cesto desi kada je sastav izmesan, kada momci dobiju neuobicajene uloge i kada se ritam raspadne kroz izmene. Zubimendi je radio i bekovski posao, pokrivao gde je trebalo i bio deo akcije za Daumanov drugi gol. Mozda nije svaka situacija pozadi bila cista, ali tesko je traziti dlaku u jajetu od igraca koji pokriva pola terena da bi tim mogao da odmori druge.
 
 Đokeres je startovao, ali ni ovde nije dobio vecu pricu od igre. To se vidi i boli, jer je igrac koji ima kvalitet i koji nam je potreban. Deluje kao da u nekim trenucima vise ne veruje ni u sledeci pas ni u sledeci pokret. Ipak, roster je dug, utakmica je mnogo, a minute ce dolaziti. Ne treba ga sahranjivati zbog loseg perioda. Treba mu jedna prava situacija, jedan gol ili jedan mec da mu vrati ono sto napadacu najbrze nestane: veru da ce lopta opet doci bas njemu.
 
-Na kraju: 2:0 u Sanderlendu, 4:2 protiv Ipsvica i prolaz dalje. Raya je doneo hladnu glavu kada je bilo najvrelije. Bruno je doneo prvi udarac u Arsenal dresu. Douman je pokazao da buducnost ne ceka red. A sada, ako nista drugo, nekoliko igraca je dobilo odmor koji im je bio potreban.
+Na kraju: 2:0 u Sanderlendu, 4:2 protiv Ipsvica i prolaz dalje. Raya je doneo hladnu glavu kada je bilo najvrelije. Bruno je doneo prvi udarac u Arsenal dresu. Dauman je pokazao da buducnost ne ceka red. A sada, ako nista drugo, nekoliko igraca je dobilo odmor koji im je bio potreban.
 
 Pratite nas. Ide se dalje.
 
