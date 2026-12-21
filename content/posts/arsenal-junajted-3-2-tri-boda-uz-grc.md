@@ -9,7 +9,7 @@ date: "2026-12-21"
 publishedAt: "2026-12-21T20:00:00+01:00"
 category: utakmice
 featured: true
-coverImage: "/media/arsenal/kai-havertz-arsenal-2026-commons-cover.jpg"
+coverImage: ""
 ---
 
 Nova pobeda, nova tri boda, i Arsenal i dalje prvi na tabeli. A veliki rival? Mančester junajted će Božić dočekati na dnu Premijer lige, dvadeseti, posle 3:2 na Emirejtsu. Na papiru je to večer za uživanje. U stvarnosti je to bila utakmica koja je trebalo da bude rutina, a završila se grčem, gledanjem na sat i olakšanjem kad je sudija odsvirao kraj.
@@ -35,7 +35,5 @@ Arteta je rekao da su to bila „dva različita poluvremena“, da je ekipa u pr
 Avaj, nije bilo lepo do kraja. Ali tri boda su tri boda. Sledeća stanica je gostovanje Kristal Palasu u nedelju, 27. decembra. Tamo bi bilo lepo da vidimo i drugo poluvreme kakvo je bilo prvo.
 
 Prvi smo za Božić. Idemo dalje. COYG.
-
-*Naslovna fotografija: [Chensiyuan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1_kai_havertz_2026.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 _Autor: B._
