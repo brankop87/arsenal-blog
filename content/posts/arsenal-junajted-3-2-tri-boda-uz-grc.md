@@ -33,7 +33,7 @@ I opet ono naše pitanje: Đokeres ceo meč na klupi, Dauman takođe. Kada je ut
 
 Arteta je rekao da su to bila „dva različita poluvremena“, da je ekipa u prvom bila „apsolutno briljantna“ i podsetio da smo prošle sezone ovu utakmicu izgubili, pa da treba biti zadovoljan — ali da ima stvari koje moraju da se poprave. I tu je cela priča. Arsenal ima 37 bodova i šest bodova prednosti ispred Sitija. Junajted Poketina ima 11 i dno tabele.
 
-Avaj, nije bilo lepo do kraja. Ali tri boda su tri boda. Sledeća stanica je [gostovanje Kristal Palasu](/blog/arsenal-kristal-palas-najava-djokeres-pitbul) u nedelju, 27. decembra. Tamo bi bilo lepo da vidimo i drugo poluvreme kakvo je bilo prvo.
+Avaj, nije bilo lepo do kraja. Ali tri boda su tri boda. Sledeća stanica je [gostovanje Kristal Palasu](/blog/arsenal-kristal-palas-najava-djokeres-pitbul) u nedelju, 27. decembra. Tamo bi bilo lepo da vidimo i drugo poluvreme kakvo je bilo prvo. Nažalost, [nismo ga videli](/blog/arsenal-kristal-palas-1-1-djokeres-mrvice).
 
 Prvi smo za Božić. Idemo dalje. COYG.
 

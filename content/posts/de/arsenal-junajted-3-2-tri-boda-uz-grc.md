@@ -22,7 +22,7 @@ Und wieder unsere Frage: Gyökeres das ganze Spiel auf der Bank, Dowman ebenso. 
 
 Arteta sagte, es seien „zwei verschiedene Halbzeiten“ gewesen, in der ersten sei die Mannschaft „absolut brillant“ gewesen, und er erinnerte daran, dass wir dieses Spiel in der vergangenen Saison verloren haben. Man müsse also zufrieden sein, aber es gebe Dinge, die besser werden müssen. Und das ist die ganze Geschichte. Arsenal hat 37 Punkte und sechs Punkte Vorsprung auf City. Pochettinos United hat 11 und das Tabellenende.
 
-Tja, schön war es nicht bis zum Schluss. Aber drei Punkte sind drei Punkte. Die nächste Station ist das [Auswärtsspiel bei Crystal Palace](/de/blog/arsenal-kristal-palas-najava-djokeres-pitbul) am Sonntag, dem 27. Dezember. Es wäre schön, dort auch eine zweite Halbzeit zu sehen, wie es hier die erste war.
+Tja, schön war es nicht bis zum Schluss. Aber drei Punkte sind drei Punkte. Die nächste Station ist das [Auswärtsspiel bei Crystal Palace](/de/blog/arsenal-kristal-palas-najava-djokeres-pitbul) am Sonntag, dem 27. Dezember. Es wäre schön, dort auch eine zweite Halbzeit zu sehen, wie es hier die erste war. Leider [kam es anders](/de/blog/arsenal-kristal-palas-1-1-djokeres-mrvice).
 
 Wir sind an Weihnachten Erster. Weiter geht’s. COYG.
 

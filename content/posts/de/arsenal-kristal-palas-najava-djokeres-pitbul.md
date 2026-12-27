@@ -26,7 +26,7 @@ Zum ersten Mal haben wir einen Pitbull im Sturm. Technisch ist er vielleicht nic
 
 Die meisten Vorschauen sehen wieder Havertz in der Spitze. Mal sehen, was sich der Spanier diesmal überlegt hat.
 
-Bleibt wie immer bei uns und verfolgt, wie es weitergeht. COYG.
+Bleibt wie immer bei uns und verfolgt, wie es weitergeht. COYG. Wie es ausging, steht im [Bericht aus dem Selhurst Park](/de/blog/arsenal-kristal-palas-1-1-djokeres-mrvice).
 
 *Titelfoto: Viktor Gyökeres im Selhurst Park vor dem Spiel Crystal Palace – Arsenal, 24. Mai 2026. Foto: [Chensiyuan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1_Viktor_Gy%C3%B6keres_2026.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), zugeschnitten.*
 

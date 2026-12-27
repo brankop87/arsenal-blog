@@ -26,7 +26,7 @@ For the first time we have a pitbull up front. He may not be the most technicall
 
 Most previews once again have Havertz up front. We will see what the Spaniard has prepared this time.
 
-Stay with us as always and follow how it unfolds. COYG.
+Stay with us as always and follow how it unfolds. COYG. How it ended is in the [report from Selhurst](/en/blog/arsenal-kristal-palas-1-1-djokeres-mrvice).
 
 *Cover photo: Viktor Gyökeres at Selhurst Park before Crystal Palace v Arsenal, 24 May 2026. By [Chensiyuan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1_Viktor_Gy%C3%B6keres_2026.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped.*
 

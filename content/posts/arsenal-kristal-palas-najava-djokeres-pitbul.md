@@ -36,7 +36,7 @@ Po prvi put imamo pitbula u špicu. Možda tehnički nije najpotkovaniji, ali gr
 
 Većina najava u špicu opet vidi Haverca. Videćemo šta je Španac ovaj put spremio od ekipe.
 
-Budite sa nama kao i uvek i pratite razvoj situacije. COYG.
+Budite sa nama kao i uvek i pratite razvoj situacije. COYG. Kako se završilo, pročitajte u [izveštaju sa Selhersta](/blog/arsenal-kristal-palas-1-1-djokeres-mrvice).
 
 *Naslovna fotografija: Viktor Đokeres na Selherst parku pred utakmicu Kristal Palas – Arsenal, 24. maj 2026. Autor: [Chensiyuan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1_Viktor_Gy%C3%B6keres_2026.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), isečeno.*
 

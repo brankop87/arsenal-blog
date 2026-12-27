@@ -22,7 +22,7 @@ And that question of ours again: Gyökeres on the bench for the whole match, Dow
 
 Arteta said it was "two different halves", that in the first the team was "absolutely brilliant", and he reminded everyone that we lost this match last season, so we should be happy, but that there are things that need to improve. And that is the whole story. Arsenal have 37 points and a six-point lead over City. Pochettino's United have 11 and the bottom of the table.
 
-Alas, it was not pretty all the way through. But three points are three points. The next stop is a [trip to Crystal Palace](/en/blog/arsenal-kristal-palas-najava-djokeres-pitbul) on Sunday, 27 December. It would be nice to see a second half there like the first one was here.
+Alas, it was not pretty all the way through. But three points are three points. The next stop is a [trip to Crystal Palace](/en/blog/arsenal-kristal-palas-najava-djokeres-pitbul) on Sunday, 27 December. It would be nice to see a second half there like the first one was here. Sadly, [we did not](/en/blog/arsenal-kristal-palas-1-1-djokeres-mrvice).
 
 We are top at Christmas. On we go. COYG.
 
