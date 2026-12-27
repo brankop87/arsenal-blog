@@ -15,7 +15,7 @@ instagramPostId: "Df7rhbvIc6B"
 
 Četiri remija zaredom, a svaki ostavi isti osećaj: mogli smo više. U Njukaslu 2:2, protiv Dortmunda 1:1, sa Sitijem opet 2:2, pa 1:1 na teškom gostovanju Brentfordu. Nismo izgubili prvo mesto, ali prednost se istopila na četiri boda. Još smo na vrhu. Samo, to više nije razlog da uzdahnemo i kažemo „dobro je“ — vreme je da ponovo počnemo da pobeđujemo.
 
-Protiv Brentforda nas je Eberechi Eze doveo u vođstvo, a imali smo prilike i da utakmicu prelomimo. Odegard je pogodio stativu, a bilo je i drugih situacija u kojima je trebalo da završimo posao. Umesto toga, ostavili smo domaćima otvorena vrata, pa je Dango Ouattara u 88. minutu kaznio ono naše staro „još samo malo kontrole“. Arteta je posle meča priznao da su igrači bili „besniji od mene“ i da je nagrada koju dobijamo „verovatno nedovoljna“. Teško je ne složiti se. [Artetine reči posle derbija](https://www.aol.com/articles/arteta-saliba-return-dowman-future-163015000.html) pokazuju da i on vidi raskorak između igre koju pravimo i bodova koje uzimamo.
+Protiv Brentforda nas je Eberechi Eze doveo u vođstvo, a imali smo prilike i da utakmicu prelomimo. Odegard je pogodio stativu, a bilo je i drugih situacija u kojima je trebalo da završimo posao. Umesto toga, ostavili smo domaćima otvorena vrata, pa je Dango Ouattara u 88. minutu kaznio ono naše staro „još samo malo kontrole“. Arteta je pred derbi priznao da su igrači bili „besniji od mene“ i da je nagrada koju dobijamo „verovatno nedovoljna“. Teško je ne složiti se. [Artetine reči pred derbi](https://www.aol.com/articles/arteta-saliba-return-dowman-future-163015000.html) pokazuju da i on vidi raskorak između igre koju pravimo i bodova koje uzimamo.
 
 ## Đokeresu daj loptu — pa neka naplati minute
 

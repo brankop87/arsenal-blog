@@ -30,7 +30,7 @@ Negde se već vrte i podaci da kao napadač ima najmanje kontakata s loptom, a p
 
 Možda je moglo više. Možda je moglo bolje. Ali tri boda su tu i to se videlo i na licima igrača. Njima je možda delovalo dovoljno, ali nama navijačima srce opet samo što nije puklo, jer se film iz prošlih sezona vraća čim vidiš da je rezultat samo 1:0. Znaš da jedan gol ne znači ništa dok sat ne stane.
 
-Sada pogled ide ka Sitiju. Čeka ih tvrdo gostovanje, i ako izvuku samo bod, Arsenal je i matematički šampion. Ali nema razloga da se sada prebrzo leti. Uzeta su tri boda, ide odmor, pa navijanje za Brentford, a onda i poslednji korak protiv Kristal Palasa u završnom kolu.
+Sada pogled ide ka Sitiju. Čeka ih tvrdo gostovanje, i ako izvuku samo bod, Arsenal je i matematički šampion. Ali nema razloga da se sada prebrzo leti. Uzeta su tri boda, ide odmor, pa navijanje za Bournemouth, a onda i poslednji korak protiv Kristal Palasa u završnom kolu.
 
 I tu opet nema mesta za romantiku oko tuđih motiva. Priča se već o bonusima, o Ezeu, o tome kako će Palas pristupiti svemu, ali Premijer liga ne radi tako. Svako igra. Tako i Arsenal mora u sledeći meč sa sto odsto snage i nikako drugačije. Ovakva šansa da je sve do tebe retko se nudi.
 

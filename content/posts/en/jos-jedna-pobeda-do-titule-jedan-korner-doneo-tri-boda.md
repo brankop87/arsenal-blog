@@ -16,7 +16,7 @@ There are already numbers going around somewhere saying that, as a striker, he h
 
 Maybe there could have been more. Maybe it could have been better. But the three points are there, and you could see that on the players' faces too. To them it may have felt like enough, but for us fans the heart very nearly burst again, because the film from past seasons starts playing the moment you see that the score is only 1-0. You know that one goal means nothing until the clock stops.
 
-Now all eyes turn to City. A tough away game awaits them, and if they take only a point, Arsenal are champions mathematically as well. But there is no reason to get carried away too quickly now. The three points have been taken, rest comes next, then cheering for Brentford, and then the final step against Crystal Palace in the last round.
+Now all eyes turn to City. A tough away game awaits them, and if they take only a point, Arsenal are champions mathematically as well. But there is no reason to get carried away too quickly now. The three points have been taken, rest comes next, then cheering for Bournemouth, and then the final step against Crystal Palace in the last round.
 
 And here again there is no room for romance about other people's motives. There is already talk of bonuses, of Eze, of how Palace will approach it all, but the Premier League does not work like that. Everyone plays. So Arsenal too must go into the next match at one hundred per cent and no other way. A chance like this, where it is all down to you, is rarely offered.
 

@@ -16,7 +16,7 @@ Irgendwo kursieren schon Zahlen, wonach er als Stürmer die wenigsten Ballkontak
 
 Vielleicht wäre mehr drin gewesen. Vielleicht wäre es besser gegangen. Aber die drei Punkte sind da, und das sah man auch in den Gesichtern der Spieler. Ihnen kam es vielleicht genug vor, aber uns Fans ist wieder fast das Herz zersprungen, denn der Film aus den vergangenen Spielzeiten läuft sofort wieder an, wenn du siehst, dass es nur 1:0 steht. Du weißt, dass ein Tor nichts bedeutet, bis die Uhr stehen bleibt.
 
-Jetzt richtet sich der Blick auf City. Auf sie wartet ein hartes Auswärtsspiel, und wenn sie nur einen Punkt holen, ist Arsenal auch rechnerisch Meister. Aber es gibt keinen Grund, jetzt zu früh abzuheben. Die drei Punkte sind eingefahren, jetzt kommt die Erholung, dann das Daumendrücken für Brentford und dann der letzte Schritt gegen Crystal Palace am letzten Spieltag.
+Jetzt richtet sich der Blick auf City. Auf sie wartet ein hartes Auswärtsspiel, und wenn sie nur einen Punkt holen, ist Arsenal auch rechnerisch Meister. Aber es gibt keinen Grund, jetzt zu früh abzuheben. Die drei Punkte sind eingefahren, jetzt kommt die Erholung, dann das Daumendrücken für Bournemouth und dann der letzte Schritt gegen Crystal Palace am letzten Spieltag.
 
 Und auch da ist kein Platz für Romantik über die Motive anderer. Man redet schon über Prämien, über Eze, darüber, wie Palace das alles angehen wird, aber so funktioniert die Premier League nicht. Jeder spielt. Also muss auch Arsenal mit hundert Prozent Kraft ins nächste Spiel gehen und nicht anders. So eine Chance, bei der alles an dir selbst liegt, bietet sich selten.
 

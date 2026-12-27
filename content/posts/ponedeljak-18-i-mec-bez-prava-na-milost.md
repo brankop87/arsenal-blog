@@ -1,10 +1,10 @@
 ﻿---
 title: "Ponedeljak 18. i meč bez prava na milost"
-excerpt: "Burnley je poslednji na tabeli i davno je otpisan, ali baš zato ovakvi mečevi umeju da prevare. Arsenal je na papiru jači u svakom smislu, ali sada više nema mesta za taktiziranje, računanje i polu-korak: treba uzeti utakmicu za vrat i ne pustiti je do kraja."
+excerpt: "Burnley je pretposlednji na tabeli i davno je otpisan, ali baš zato ovakvi mečevi umeju da prevare. Arsenal je na papiru jači u svakom smislu, ali sada više nema mesta za taktiziranje, računanje i polu-korak: treba uzeti utakmicu za vrat i ne pustiti je do kraja."
 titleEn: "Monday the 18th and a match with no room for mercy"
-excerptEn: "Burnley may be bottom and written off, but that is exactly why matches like this can deceive. Arsenal are stronger in every obvious way, yet this is no time for hesitation or calculation: they have to grab the game by the throat and keep it there."
+excerptEn: "Burnley may be second from bottom and written off, but that is exactly why matches like this can deceive. Arsenal are stronger in every obvious way, yet this is no time for hesitation or calculation: they have to grab the game by the throat and keep it there."
 titleDe: "Montag, der 18., und ein Spiel ohne Platz für Gnade"
-excerptDe: "Burnley steht zwar ganz unten und wirkt abgeschrieben, doch genau deshalb können solche Spiele trügerisch sein. Arsenal ist auf dem Papier in jeder Hinsicht stärker, aber jetzt ist keine Zeit für Zögern oder Rechnen: Das Spiel muss am Hals gepackt und bis zum Ende festgehalten werden."
+excerptDe: "Burnley steht zwar auf dem vorletzten Platz und wirkt abgeschrieben, doch genau deshalb können solche Spiele trügerisch sein. Arsenal ist auf dem Papier in jeder Hinsicht stärker, aber jetzt ist keine Zeit für Zögern oder Rechnen: Das Spiel muss am Hals gepackt und bis zum Ende festgehalten werden."
 date: "2026-05-18"
 publishedAt: "2026-05-18T08:00:00+02:00"
 category: utakmice
@@ -14,7 +14,7 @@ coverImage: "https://images.pexels.com/photos/1884574/pexels-photo-1884574.jpeg?
 
 Ponedeljak 18-i. Ako gledamo broj, to je punoletstvo, vatreno krštenje, trenutak kada više nema nazad i kada obaveze više nisu priča nego stvarnost. Tako i ovo dođe Arsenalu. Jedna od poslednje dve utakmice za titulu, meč u kojem si na papiru, uživo i u svakom mogućem smislu jači protivnik, ali to moraš da dokažeš. Ne smeš da ga otaljaš, ne smeš da ga vodiš na pola gasa, ne smeš da taktiziraš. Ovde moraš da uzmeš dušu protivniku.
 
-Burnley je poslednji na tabeli i odavno je digao ruke od lepih snova, ali baš tu i leži zamka. Ovakve ekipe, kada više nemaju šta da čuvaju, umeju da zaigraju bez kočnice, bez stida i bez računice. A i nije da nismo već videli upozorenje. Cityju su uzeli gotovo sve, držali ga na ivici i pokazali da i navodno mrtav tim može da pretvori veče favorita u problem ako dobije jedan kontranapad, jedan prekid ili jednu pukotinu u ritmu.
+Burnley je pretposlednji na tabeli i odavno je digao ruke od lepih snova, ali baš tu i leži zamka. Ovakve ekipe, kada više nemaju šta da čuvaju, umeju da zaigraju bez kočnice, bez stida i bez računice. A i nije da nismo već videli upozorenje. Cityju su uzeli gotovo sve, držali ga na ivici i pokazali da i navodno mrtav tim može da pretvori veče favorita u problem ako dobije jedan kontranapad, jedan prekid ili jednu pukotinu u ritmu.
 
 Zato ovo nije laka utakmica, ma koliko to tabela vikala na prvi pogled. Ovo je utakmica u kojoj se vidi šampion, ili se vidi kako noge klecaju kada je trenutak najveći. Nemilosrdnost ili nervoza. Nema mnogo između.
 
