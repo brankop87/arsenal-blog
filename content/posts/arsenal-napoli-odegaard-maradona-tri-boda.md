@@ -7,7 +7,7 @@ titleDe: "Napoli überlebt, Arsenal nimmt die Punkte mit: Odegaard entscheidet i
 excerptDe: "Arsenal gewann zum Auftakt der Champions League mit 1:0 beim Napoli im Stadio Diego Armando Maradona. Das Ergebnis sagt aber kaum aus, wie viele Chancen die Gunners vor Odegaards Linksschuss an den Pfosten vergaben."
 date: "2026-09-11"
 publishedAt: "2026-09-11T21:30:00+02:00"
-category: utakmice
+category: takmicenja
 featured: true
 coverImage: "/media/arsenal/stadio-maradona-napoli-2025-cover.jpg"
 ---

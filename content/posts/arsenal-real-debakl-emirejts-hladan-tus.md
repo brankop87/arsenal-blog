@@ -7,7 +7,7 @@ titleDe: "Debakel im Emirates – kam es zur richtigen Zeit?"
 excerptDe: "Real Madrid traf viermal vor der Pause, Mbappé brach einen Rekord von Messi und Arsenal ist seit sechs Spielen sieglos. Eine kalte Dusche, die vielleicht genau richtig kam — am Sonntag gegen Bournemouth muss die Serie enden."
 date: "2026-12-12"
 publishedAt: "2026-12-12T15:00:00+01:00"
-category: utakmice
+category: takmicenja
 featured: true
 coverImage: ""
 score: "2:4"

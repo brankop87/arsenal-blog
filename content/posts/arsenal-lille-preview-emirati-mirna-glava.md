@@ -7,7 +7,7 @@ titleDe: "Ein Abend für kühle Köpfe: Lille kommt ins Emirates"
 excerptDe: "Arsenal empfängt heute Abend Lille in der Champions League. Nach Neapel und mehreren harten Spielen ist das genau der Abend, an dem Ernsthaftigkeit, Rhythmus und kühle Köpfe zählen."
 date: "2026-10-13"
 publishedAt: "2026-10-13T17:30:00+02:00"
-category: utakmice
+category: takmicenja
 featured: true
 coverImage: "/media/arsenal/emirates-stadium-ucl-night-cover.jpg"
 ---

@@ -6,7 +6,7 @@ excerptEn: "Arsenal are back in the Champions League final for the first time si
 titleDe: "Erstes Finale nach zwei Jahrzehnten: Budapest ist gebucht"
 excerptDe: "Arsenal steht zum ersten Mal seit 2006 wieder im Champions-League-Finale. Gegen Atleti war nicht alles sauber und leicht, aber es gab genug Feuer, genug Härte und genug Viktor, damit Nordlondon endlich wieder laut von Budapest träumen darf."
 date: "2026-05-06"
-category: utakmice
+category: takmicenja
 featured: true
 coverImage: "https://images.pexels.com/photos/46798/the-ball-stadion-football-the-pitch-46798.jpeg?auto=compress&cs=tinysrgb&w=1600"
 ---

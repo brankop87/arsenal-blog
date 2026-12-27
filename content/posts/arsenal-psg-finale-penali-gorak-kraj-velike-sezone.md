@@ -7,7 +7,7 @@ titleDe: "Arsenal scheitert im Elfmeterschießen, doch genau das muss jetzt Trei
 excerptDe: "PSG verteidigte am 30. Mai 2026 die Champions League nach einem 1:1 und einem 4:3 im Elfmeterschießen, doch Arsenal zeigte selbst in der Niederlage, warum diese Mannschaft ungeschlagen ins Finale kam und noch lange nicht fertig ist."
 date: "2026-05-31"
 publishedAt: "2026-05-31T22:35:00+02:00"
-category: utakmice
+category: takmicenja
 featured: true
 coverImage: "/media/arsenal/gabriel-ucl-final-heartbreak-2026.jpeg"
 ---

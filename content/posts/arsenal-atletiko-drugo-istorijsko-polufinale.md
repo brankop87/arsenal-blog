@@ -6,7 +6,7 @@ excerptEn: "After beating Newcastle, Arsenal head to Madrid for the first half o
 titleDe: "Ein zweites historisches Halbfinale verlangt ein Arsenal ohne Zögern"
 excerptDe: "Nach dem Sieg gegen Newcastle reist Arsenal nach Madrid zum ersten Teil der größten Prüfung der Saison. Gegen Simeones Atleti reicht Geduld allein nicht: Es braucht Ruhe, Mut und ein Team, das nicht zuerst blinzelt."
 date: "2026-04-28"
-category: utakmice
+category: takmicenja
 featured: true
 coverImage: "https://images.pexels.com/photos/3621104/pexels-photo-3621104.jpeg?auto=compress&cs=tinysrgb&w=1600"
 ---

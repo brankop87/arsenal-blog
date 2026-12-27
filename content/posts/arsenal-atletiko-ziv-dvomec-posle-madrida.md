@@ -6,7 +6,7 @@ excerptEn: "Arsenal left Madrid with a 1-1 draw and a live tie ahead of the seco
 titleDe: "Punkteteilung im Metropolitano: Arsenal hält dem Druck des Heimteams stand"
 excerptDe: "Arsenal verlässt Madrid mit einem 1:1 und hält das Duell vor dem Rückspiel in London offen. Gyokeres brachte die Nacht per Elfmeter in Gang, Atleti antwortete auf dieselbe Weise - und am Ende blieb das Gefühl, dass mehr möglich gewesen wäre."
 date: "2026-04-30"
-category: utakmice
+category: takmicenja
 featured: true
 coverImage: "https://images.pexels.com/photos/114296/pexels-photo-114296.jpeg?auto=compress&cs=tinysrgb&w=1600"
 ---
