@@ -10,7 +10,10 @@ publishedAt: "2026-12-04T23:35:00+01:00"
 category: utakmice
 featured: true
 coverImage: ""
-instagramPostId: "Df7rhbvIc6B"
+match:
+  opponent: totenhem
+  competition: premijer-liga
+  date: "2026-12-06"
 ---
 
 Četiri remija zaredom, a svaki ostavi isti osećaj: mogli smo više. U Njukaslu 2:2, protiv Dortmunda 1:1, sa Sitijem opet 2:2, pa 1:1 na teškom gostovanju Brentfordu. Nismo izgubili prvo mesto, ali prednost se istopila na četiri boda. Još smo na vrhu. Samo, to više nije razlog da uzdahnemo i kažemo „dobro je“ — vreme je da ponovo počnemo da pobeđujemo.
@@ -36,7 +39,5 @@ Totenhem se pod Robertom De Zerbijem podigao i ne dolazi kao ekipa koja će nam 
 Arteta derbi zove „najlepšom utakmicom sezone“, ali odmah dodaje da ćemo do pobede morati ponovo da dođemo na terenu. [Upravo to je dobra mera za ovaj meč](https://www.thestar.com.my/sport/football/2026/12/04/soccer-arsenal039s-wobble-gives-revived-spurs-derby-belief): istorija i tabela jesu na našoj strani, ali niko nam neće dati tri boda zato što smo prošle sezone slavili ili zato što još držimo prvo mesto.
 
 [Derbi je u nedelju](/blog/arsenal-totenhem-remi-kriza-medju-topdzijama), 6. decembra, u 17.30 po našem vremenu. Imamo razloga za nervozu, ali i sve što nam treba da okrenemo raspoloženje: kvalitet, karakter i napadača koji traži svoju seriju. Sada je vreme da se traženje završi. Da Đokeres naplati minute, Odegard nađe taj pas, a krila prestanu da budu pitanje. COYG.
-
-_Fotografija: objava [Deklana Rajsa na Instagramu](https://www.instagram.com/p/Df7rhbvIc6B/), prikazana preko ugrađenog Instagram prikaza._
 
 _Autor: B._

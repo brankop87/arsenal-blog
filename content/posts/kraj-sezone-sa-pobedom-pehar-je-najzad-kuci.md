@@ -9,7 +9,15 @@ date: "2026-05-24"
 publishedAt: "2026-05-24T22:40:00+02:00"
 category: utakmice
 featured: true
-coverImage: "/media/arsenal/arsenal-champions-trophy-2026.png"
+coverImage: ""
+score: "2:1"
+match:
+  opponent: palas
+  competition: premijer-liga
+  date: "2026-05-24"
+  goals: "Žezus, Madueke"
+  goalsIntl: "Jesus, Madueke"
+  against: "Mateta"
 ---
 
 Kraj sezone sa pobedom. Ne onom pobedom koja para zivce, lomi nokte i tera te da svaku sekundu meris kroz tabelu, nego pobedom koja je dosla kao tacka na jednu ogromnu godinu. Videlo se od prvog minuta da ovde nema one pune takmicarske krvi. Igralo se mekse, mirnije i bez velike zurbe. I realno, tesko da bi bilo tako da Manchester City nije jos u utorak, 19. maja 2026, prosuo titulu remijem protiv Bournemoutha kada se cekala njihova pobeda.

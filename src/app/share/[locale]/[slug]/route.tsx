@@ -6,6 +6,7 @@ import { supportedLocales, type Locale } from '@/lib/i18n'
 import { getAllPosts, localizePostMeta } from '@/lib/posts'
 import { getCategoryTheme } from '@/lib/postTheme'
 import { SHARE_IMAGE_SIZE } from '@/lib/shareImage'
+import { coverBackground, getCover, type Cover } from '@/lib/cover'
 
 // Sve kartice se prave jednom, tokom build-a. Nista se ne crta na zahtev.
 export const dynamic = 'force-static'
@@ -46,6 +47,60 @@ function titleSize(length: number, hasScore: boolean) {
   return hasScore ? size - 8 : size
 }
 
+const DISPLAY = 'Playfair, PlayfairExt'
+
+function CoverCard({ cover }: { cover: Cover }) {
+  const frame = {
+    width: '100%',
+    height: '100%',
+    display: 'flex',
+    flexDirection: 'column' as const,
+    justifyContent: 'space-between',
+    padding: '40px 64px 36px',
+    color: '#fff',
+    backgroundImage: coverBackground(cover),
+    fontFamily: 'Barlow, BarlowExt',
+  }
+
+  if (cover.kind === 'text') {
+    return (
+      <div style={frame}>
+        <div style={{ display: 'flex', fontFamily: DISPLAY, fontSize: 38 }}>The Cannon</div>
+        <div style={{ display: 'flex', flexDirection: 'column' }}>
+          <div style={{ display: 'flex', fontSize: 280, lineHeight: 0.95 }}>{cover.big}</div>
+          <div style={{ display: 'flex', fontSize: 52, letterSpacing: 2, textTransform: 'uppercase' }}>{cover.small}</div>
+        </div>
+        <div style={{ display: 'flex', fontSize: 28, letterSpacing: 2 }}>cannonculture.com</div>
+      </div>
+    )
+  }
+
+  const sides = [
+    { ...cover.arsenal, ink: '#fff', align: 'flex-start' as const, note: '' },
+    { ...cover.opponent, ink: cover.ink, align: 'flex-end' as const, note: cover.note },
+  ]
+
+  return (
+    <div style={frame}>
+      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 28, letterSpacing: 3, textTransform: 'uppercase' }}>
+        <div style={{ display: 'flex' }}>{cover.competition}</div>
+        <div style={{ display: 'flex', color: cover.ink }}>{cover.date}</div>
+      </div>
+      <div style={{ display: 'flex', justifyContent: 'space-between' }}>
+        {sides.map((side) => (
+          <div key={side.name} style={{ display: 'flex', flexDirection: 'column', alignItems: side.align, width: '48%', color: side.ink }}>
+            <div style={{ display: 'flex', fontSize: side.score ? 46 : 82, letterSpacing: 3, textTransform: 'uppercase' }}>{side.name}</div>
+            {side.score ? <div style={{ display: 'flex', fontSize: 290, lineHeight: 0.95 }}>{side.score}</div> : null}
+            {side.goals ? <div style={{ display: 'flex', fontSize: 30 }}>{side.goals}</div> : null}
+            {side.note ? <div style={{ display: 'flex', fontSize: 30 }}>{side.note}</div> : null}
+          </div>
+        ))}
+      </div>
+      <div style={{ display: 'flex', fontFamily: DISPLAY, fontSize: 38 }}>The Cannon</div>
+    </div>
+  )
+}
+
 export async function GET(_request: Request, { params }: { params: Promise<Params> }) {
   const { locale: rawLocale, slug } = await params
   const locale = rawLocale as Locale
@@ -54,6 +109,11 @@ export async function GET(_request: Request, { params }: { params: Promise<Param
 
   const post = localizePostMeta(source, locale)
   const theme = getCategoryTheme(post.category)
+  const cover = getCover(post, locale)
+  if (cover) {
+    return new ImageResponse(<CoverCard cover={cover} />, { ...SHARE_IMAGE_SIZE, fonts: await loadFonts() })
+  }
+
   const score = locale === 'en' ? post.score?.replace(':', '-') : post.score
 
   return new ImageResponse(

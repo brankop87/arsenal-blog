@@ -5,6 +5,8 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import PostCard from '@/components/PostCard'
 import LatestStories from '@/components/LatestStories'
+import DesignedCover from '@/components/DesignedCover'
+import { getCover } from '@/lib/cover'
 import SubscribeForm from '@/components/SubscribeForm'
 import { getCategoryLabel } from '@/lib/categories'
 import { getCategoryTheme, getFallbackCoverBackground } from '@/lib/postTheme'
@@ -37,6 +39,7 @@ export default async function LocalizedBlogPostPage({ slug, locale }: Props) {
     })
   } catch {}
 
+  const cover = getCover(post, locale)
   const heroBackground = post.coverImage
     ? `linear-gradient(180deg, rgba(0,0,0,0.12), rgba(0,0,0,0.38)), url(${post.coverImage}) center/cover no-repeat`
     : getFallbackCoverBackground(post.category)
@@ -46,23 +49,28 @@ export default async function LocalizedBlogPostPage({ slug, locale }: Props) {
       <Navbar locale={locale} />
       <main style={{ background: '#0A0A0A', minHeight: '100vh' }}>
         <section style={{ maxWidth: '1240px', margin: '0 auto', padding: '2rem 1.5rem 0' }}>
-          <div style={{ position: 'relative', minHeight: '580px', overflow: 'hidden', borderRadius: '32px', background: heroBackground, border: '1px solid rgba(255,255,255,0.06)', boxShadow: '0 30px 80px rgba(0,0,0,0.28)' }}>
-            {!post.coverImage && (
+          <div style={{ position: 'relative', minHeight: '580px', overflow: 'hidden', borderRadius: '32px', background: cover ? '#111' : heroBackground, border: '1px solid rgba(255,255,255,0.06)', boxShadow: '0 30px 80px rgba(0,0,0,0.28)' }}>
+            {cover && (
+              <div style={{ position: 'relative', height: 'clamp(300px, 32vw, 400px)' }}>
+                <DesignedCover cover={cover} variant="hero" />
+              </div>
+            )}
+            {!cover && !post.coverImage && (
               <>
                 <div style={{ position: 'absolute', top: '2rem', right: '2rem', width: '240px', height: '240px', border: `1px solid ${theme.stroke}`, borderRadius: '50%', opacity: 0.24 }} />
                 <div style={{ position: 'absolute', top: '4rem', right: '4rem', width: '180px', height: '180px', border: `1px solid ${theme.stroke}`, borderRadius: '50%', opacity: 0.18 }} />
               </>
             )}
-            <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(8,8,8,0.18) 0%, rgba(8,8,8,0.34) 36%, rgba(8,8,8,0.96) 100%)' }} />
-            <div style={{ position: 'absolute', inset: '1.8rem auto 1.8rem 0', width: '5px', background: theme.accent, zIndex: 2 }} />
-            <div style={{ position: 'relative', zIndex: 2, display: 'flex', minHeight: '580px', alignItems: 'flex-end', padding: '2.25rem' }}>
+            {!cover && <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(8,8,8,0.18) 0%, rgba(8,8,8,0.34) 36%, rgba(8,8,8,0.96) 100%)' }} />}
+            {!cover && <div style={{ position: 'absolute', inset: '1.8rem auto 1.8rem 0', width: '5px', background: theme.accent, zIndex: 2 }} />}
+            <div style={{ position: 'relative', zIndex: 2, display: 'flex', minHeight: cover ? 0 : '580px', alignItems: 'flex-end', padding: '2.25rem' }}>
               <div style={{ maxWidth: '820px' }}>
                 <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.75rem', padding: '0.5rem 0.8rem', borderRadius: '999px', background: theme.accentSoft, border: `1px solid ${theme.stroke}`, marginBottom: '1rem' }}>
                   <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 700, fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: '#fff' }}>{catLabel}</span>
                   <span style={{ width: '1px', height: '12px', background: 'rgba(255,255,255,0.18)' }} />
                   <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontSize: '0.72rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.74)' }}>{ui.blog.feature}</span>
                 </div>
-                <h1 style={{ fontFamily: "'Playfair Display',serif", fontWeight: 900, fontSize: 'clamp(2.4rem,5vw,4.6rem)', color: '#fff', lineHeight: 0.98, marginBottom: '1rem', maxWidth: '14ch' }}>
+                <h1 style={{ fontFamily: "'Playfair Display',serif", fontWeight: 900, fontSize: locale === 'de' ? 'clamp(1.8rem,5vw,4.6rem)' : 'clamp(2.4rem,5vw,4.6rem)', overflowWrap: 'break-word', color: '#fff', lineHeight: 0.98, marginBottom: '1rem', maxWidth: '14ch' }}>
                   {post.title}
                 </h1>
                 {post.excerpt && (

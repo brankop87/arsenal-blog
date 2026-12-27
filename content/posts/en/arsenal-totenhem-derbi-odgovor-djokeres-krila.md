@@ -26,6 +26,4 @@ Arteta calls the derby "the most beautiful game of the season", but immediately 
 
 [The derby is on Sunday](/en/blog/arsenal-totenhem-remi-kriza-medju-topdzijama), 6 December, at 4.30pm UK time. We have reasons to be nervous, but also everything we need to turn the mood around: quality, character and a striker searching for his run. Now it is time for the search to end. For Gyökeres to make his minutes count, for Ødegaard to find that pass, and for the wings to stop being a question. COYG.
 
-_Photo: post by [Declan Rice on Instagram](https://www.instagram.com/p/Df7rhbvIc6B/), shown via the embedded Instagram view._
-
 _Author: B._

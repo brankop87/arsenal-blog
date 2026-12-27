@@ -6,6 +6,8 @@ import { PostMeta } from '@/lib/posts'
 import { getCategoryLabel } from '@/lib/categories'
 import { getCategoryTheme, getFallbackCoverBackground } from '@/lib/postTheme'
 import { Locale, localePrefix } from '@/lib/i18n'
+import { getCover } from '@/lib/cover'
+import DesignedCover from '@/components/DesignedCover'
 
 type Props = { post: PostMeta; size?: 'large' | 'medium' | 'small'; locale?: Locale }
 
@@ -24,7 +26,10 @@ function formatDate(date: string, locale: Locale) {
 
 // plain: bez potpisa "Matchday / The Cannon" pri dnu. Velika kartica ima svoj tekst
 // preko donje polovine, pa bi se potpis preklapao sa datumom.
-function CoverArt({ post, compact = false, plain = false }: { post: PostMeta; compact?: boolean; plain?: boolean }) {
+function CoverArt({ post, locale, compact = false, plain = false }: { post: PostMeta; locale: Locale; compact?: boolean; plain?: boolean }) {
+  const cover = getCover(post, locale)
+  if (cover) return <DesignedCover cover={cover} variant={compact ? 'compact' : 'card'} />
+
   const theme = getCategoryTheme(post.category)
   const hasImage = Boolean(post.coverImage)
 
@@ -99,6 +104,26 @@ export default function PostCard({ post, size = 'medium', locale = 'sr' }: Props
   const theme = getCategoryTheme(post.category)
   const href = `${localePrefix(locale)}/blog/${post.slug}`
 
+  // Naslovna sa rezultatom ima svoja slova, pa naslov ide ispod nje, a ne preko nje.
+  const cover = size === 'large' ? getCover(post, locale) : null
+  if (cover) {
+    return (
+      <Link href={href} style={{ textDecoration: 'none', display: 'block' }}>
+        <article className="card-hover" style={{ overflow: 'hidden', borderRadius: '28px', background: '#111', cursor: 'pointer', minHeight: '560px', border: '1px solid rgba(255,255,255,0.06)', boxShadow: '0 28px 70px rgba(0,0,0,0.35)' }}>
+          <div style={{ position: 'relative', height: '330px' }}>
+            <DesignedCover cover={cover} variant="hero" />
+          </div>
+          <div style={{ padding: '1.6rem 2rem 2rem' }}>
+            <div style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 700, fontSize: '0.72rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: theme.accent, marginBottom: '0.7rem' }}>{cat}</div>
+            <h2 style={{ fontFamily: "'Playfair Display',serif", fontWeight: 900, fontSize: 'clamp(1.8rem,3.2vw,2.7rem)', color: '#fff', lineHeight: 1.08, marginBottom: '0.8rem' }}>{post.title}</h2>
+            <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.78)', lineHeight: 1.7, marginBottom: '1rem', display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical' as const, overflow: 'hidden' }}>{post.excerpt}</p>
+            <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontSize: '0.74rem', letterSpacing: '0.16em', color: 'rgba(255,255,255,0.5)', textTransform: 'uppercase' }}>{date}</span>
+          </div>
+        </article>
+      </Link>
+    )
+  }
+
   if (size === 'large') {
     return (
       <Link href={href} style={{ textDecoration: 'none', display: 'block' }}>
@@ -115,7 +140,7 @@ export default function PostCard({ post, size = 'medium', locale = 'sr' }: Props
             boxShadow: '0 28px 70px rgba(0,0,0,0.35)',
           }}
         >
-          <CoverArt post={post} plain />
+          <CoverArt post={post} locale={locale} plain />
           <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(180deg, transparent 0%, rgba(7,7,7,0.18) 30%, rgba(7,7,7,0.94) 100%)` }} />
           <div style={{ position: 'absolute', top: '1.5rem', left: '1.5rem', right: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             <span
@@ -166,7 +191,7 @@ export default function PostCard({ post, size = 'medium', locale = 'sr' }: Props
       <Link href={href} style={{ textDecoration: 'none', display: 'block' }}>
         <article className="story-list-card card-hover" style={{ display: 'grid', gridTemplateColumns: '96px 1fr', gap: '1rem', padding: '1rem', border: '1px solid rgba(255,255,255,0.05)', borderRadius: '18px', background: 'rgba(255,255,255,0.02)', cursor: 'pointer' }}>
           <div style={{ position: 'relative', minHeight: '88px', overflow: 'hidden', borderRadius: '14px', background: '#1C1C1C' }}>
-            <CoverArt post={post} compact />
+            <CoverArt post={post} locale={locale} compact />
             <div style={{ position: 'absolute', inset: 0, boxShadow: `inset 0 0 0 1px ${theme.stroke}` }} />
           </div>
           <div style={{ minWidth: 0 }}>
@@ -193,8 +218,8 @@ export default function PostCard({ post, size = 'medium', locale = 'sr' }: Props
         }}
       >
         <div style={{ position: 'relative', height: '250px', background: '#101010' }}>
-          <CoverArt post={post} />
-          <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.28) 100%)' }} />
+          <CoverArt post={post} locale={locale} />
+          {post.coverImage && <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.28) 100%)' }} />}
           <div style={{ position: 'absolute', left: '1rem', top: '1rem', padding: '0.4rem 0.6rem', borderRadius: '999px', background: theme.accentSoft, border: `1px solid ${theme.stroke}`, fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 700, fontSize: '0.62rem', letterSpacing: '0.16em', textTransform: 'uppercase', color: '#fff' }}>
             {cat}
           </div>

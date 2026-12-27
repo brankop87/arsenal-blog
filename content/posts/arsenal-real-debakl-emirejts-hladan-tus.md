@@ -11,6 +11,14 @@ category: takmicenja
 featured: true
 coverImage: ""
 score: "2:4"
+match:
+  opponent: real
+  competition: liga-sampiona
+  date: "2026-12-09"
+  goals: "Odegard, Đokeres"
+  goalsIntl: "Ødegaard, Gyökeres"
+  against: "Mbape 2, Diomande, Belingem"
+  againstIntl: "Mbappé 2, Diomande, Bellingham"
 ---
 
 Možda je baš ovo trebalo Arsenalu. Zvuči čudno posle 2:4 kod kuće, ali takav je utisak: da ova ekipa ponovo oseti šta znači snaga jačeg kluba i da opet naoštri sablju. Navikli smo poslednjih nedelja da se izvlačimo — bod ovde, gol iz prekida tamo, stativa protivnika u pravom trenutku. Protiv Reala nije moglo. U Ligi šampiona nema zezanja, i to smo u sredu naučili na najteži način.

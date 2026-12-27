@@ -11,6 +11,14 @@ category: utakmice
 featured: true
 coverImage: ""
 score: "3:2"
+match:
+  opponent: junajted
+  competition: premijer-liga
+  date: "2026-12-20"
+  goals: "Tzolis, Inkapije, Haverc"
+  goalsIntl: "Tzolis, Hincapié, Havertz"
+  against: "Bruno Fernandeš 2"
+  againstIntl: "Bruno Fernandes 2"
 ---
 
 Nova pobeda, nova tri boda, i Arsenal i dalje prvi na tabeli. A veliki rival? Mančester junajted će Božić dočekati na dnu Premijer lige, dvadeseti, posle 3:2 na Emirejtsu. Na papiru je to večer za uživanje. U stvarnosti je to bila utakmica koja je trebalo da bude rutina, a završila se grčem, gledanjem na sat i olakšanjem kad je sudija odsvirao kraj.

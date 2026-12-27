@@ -26,6 +26,4 @@ Arteta nennt das Derby „das schönste Spiel der Saison“, fügt aber sofort h
 
 [Das Derby steigt am Sonntag](/de/blog/arsenal-totenhem-remi-kriza-medju-topdzijama), dem 6. Dezember, um 17:30 Uhr deutscher Zeit. Wir haben Gründe, nervös zu sein, aber auch alles, was wir brauchen, um die Stimmung zu drehen: Qualität, Charakter und einen Stürmer, der seine Serie sucht. Jetzt ist es Zeit, dass die Suche ein Ende hat. Dass Gyökeres seine Minuten nutzt, Ødegaard diesen Pass findet und die Flügel aufhören, ein Fragezeichen zu sein. COYG.
 
-_Foto: Beitrag von [Declan Rice auf Instagram](https://www.instagram.com/p/Df7rhbvIc6B/), angezeigt über die eingebettete Instagram-Ansicht._
-
 _Autor: B._

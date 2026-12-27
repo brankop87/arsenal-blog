@@ -9,7 +9,16 @@ date: "2026-05-19"
 publishedAt: "2026-05-19T22:15:00+02:00"
 category: utakmice
 featured: true
-coverImage: "/media/arsenal/arsenal-champions-team-2026.png"
+coverImage: ""
+coverText:
+  big:
+    sr: "22"
+    en: "22"
+    de: "22"
+  small:
+    sr: "godine čekanja"
+    en: "years of waiting"
+    de: "Jahre Warten"
 ---
 
 Arsenal je šampion posle 22 godine. Kakvo veče za Topdžije, kakvo slavlje i kakvo olakšanje posle svega što je ovaj tim prošao na putu do 14. titule.
