@@ -18,7 +18,7 @@ Hinter ihm zeigte Konsa erneut eine seriöse Leistung und gewann erneut. Die Neu
 
 Am Ende sind es drei Punkte und ein Sieg zum Start in die europäische Saison. Das Ergebnis mag klein sein, die Botschaft ist es nicht. Arsenal kann dominieren, auch wenn sich das Netz nicht sofort öffnet. Arsenal kann geduldig bleiben. Und Arsenal hat jetzt einen Kapitän, der mit einem Schuss einen ganzen Abend entscheiden kann.
 
-Als Nächstes folgt die Premier League und die Reise nach Sunderland. Möge die Serie weitergehen.
+Als Nächstes folgt die Premier League und die [Reise nach Sunderland](/de/blog/arsenal-sunderland-ipswich-raya-bruno-dowman). Möge die Serie weitergehen.
 
 Folgt uns für den nächsten Text und alles, was kommt.
 

@@ -24,7 +24,7 @@ Under Roberto De Zerbi, Spurs have picked themselves up, and they are not coming
 
 Arteta calls the derby "the most beautiful game of the season", but immediately adds that we will have to earn the win again on the pitch. [That is exactly the right measure for this match](https://www.thestar.com.my/sport/football/2026/12/04/soccer-arsenal039s-wobble-gives-revived-spurs-derby-belief): history and the table are on our side, but nobody is going to give us three points because we were celebrating last season or because we are still holding on to first place.
 
-The derby is on Sunday, 6 December, at 4.30pm UK time. We have reasons to be nervous, but also everything we need to turn the mood around: quality, character and a striker searching for his run. Now it is time for the search to end. For Gyökeres to make his minutes count, for Ødegaard to find that pass, and for the wings to stop being a question. COYG.
+[The derby is on Sunday](/en/blog/arsenal-totenhem-remi-kriza-medju-topdzijama), 6 December, at 4.30pm UK time. We have reasons to be nervous, but also everything we need to turn the mood around: quality, character and a striker searching for his run. Now it is time for the search to end. For Gyökeres to make his minutes count, for Ødegaard to find that pass, and for the wings to stop being a question. COYG.
 
 _Photo: post by [Declan Rice on Instagram](https://www.instagram.com/p/Df7rhbvIc6B/), shown via the embedded Instagram view._
 

@@ -4,7 +4,7 @@ title: "City are three points back: unleash the pitbull at Selhurst"
 
 New round, same story. Once again we face a team from the lower half of the table, and once again we cannot afford a slip. City did their job yesterday, won 2-1 away at Newcastle and moved to within three points of us. Tonight it is on us to get back to where we belong: six points clear.
 
-We play at Selhurst Park, with kick-off at 7pm UK time. The same ground where we lifted the trophy in May.
+We play at Selhurst Park, with kick-off at 7pm UK time. The same ground where we [lifted the trophy](/en/blog/kraj-sezone-sa-pobedom-pehar-je-najzad-kuci) in May.
 
 ## The table is lying
 
@@ -18,9 +18,9 @@ There is, admittedly, another side to it. Palace have conceded 38 goals, more th
 
 ## Arteta, let the pitbull loose
 
-I hope Arteta is slowly realising that there is no need to be stubborn, and that he can experiment with Gyökeres at least a little. He is overdoing it with keeping him on the bench. Against Bournemouth the Swede got around ten minutes, against United none at all.
+I hope Arteta is slowly realising that there is no need to be stubborn, and that he can experiment with Gyökeres at least a little. He is overdoing it with keeping him on the bench. [Against Bournemouth](/en/blog/arsenal-bournemouth-4-1-kraj-crnog-niza) the Swede got around ten minutes, [against United](/en/blog/arsenal-junajted-3-2-tri-boda-uz-grc) none at all.
 
-To be fair, he has not scored in the league yet this season. But how is he supposed to, when he has started only two league games? In the Champions League, where he does get his chance, he has scored in three matches in a row: against Slavia, Dortmund and Real. That man is hungry for duels and for goals.
+To be fair, he has not scored in the league yet this season. But how is he supposed to, when he has started only two league games? In the Champions League, where he does get his chance, he has scored in three matches in a row: against Slavia, Dortmund and [Real](/en/blog/arsenal-real-debakl-emirejts-hladan-tus). That man is hungry for duels and for goals.
 
 For the first time we have a pitbull up front. He may not be the most technically gifted, but he bites for every ball and never lets go. And that is exactly what we need: their back line without a second of peace, starting to make mistakes, our press doing its work, and there come the big chances. Against a defence that has conceded the most goals in the league and keeps cracking in the closing minutes, it is hard to imagine a better night for him.
 

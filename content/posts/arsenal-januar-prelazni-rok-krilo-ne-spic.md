@@ -20,7 +20,7 @@ Arteta je već odškrinuo vrata. Na priču da u ekipi nema mesta za još nekoga,
 
 Letos su otišli Trosar i Martineli. Na njihovo mesto došao je jedan čovek, Tzolis. Onda se u oktobru povredio Saka i odjednom smo sezonu gurali sa Maduekeom, Tzolisom i klincem od šesnaest godina.
 
-Da budem pošten prema Tzolisu: protiv Bornmuta i Junajteda je pokazao da ume. Ali šampion ne sme da zavisi od toga da li je neko krilo tog vikenda ustalo na pravu nogu. Saka se vraća, hvala bogu, samo što posle dva meseca pauze niko ne može od njega da traži da odmah nosi ekipu. A Daumana čuvajmo. On treba da uči, a ne da krpi rupe.
+Da budem pošten prema Tzolisu: protiv [Bornmuta](/blog/arsenal-bournemouth-4-1-kraj-crnog-niza) i [Junajteda](/blog/arsenal-junajted-3-2-tri-boda-uz-grc) je pokazao da ume. Ali šampion ne sme da zavisi od toga da li je neko krilo tog vikenda ustalo na pravu nogu. Saka se vraća, hvala bogu, samo što posle dva meseca pauze niko ne može od njega da traži da odmah nosi ekipu. A Daumana čuvajmo. On treba da uči, a ne da krpi rupe.
 
 Zato mi je krilo na prvom mestu. Igrač koji uzme loptu, krene na čoveka i napravi višak. Takvih imamo malo.
 
@@ -30,11 +30,11 @@ Ime koje se najviše vrti je Antonio Nusa iz Lajpciga. Norvežanin, 21 godina, k
 
 Zvuči savršeno, dok ne dođe račun. Lajpcig navodno traži oko sto miliona evra, a njihov sportski direktor Marsel Šefer je [rekao](https://www.goal.com/en-us/news/arsenal-antonio-nusa-transfer-rb-leipzig-mikel-arteta/blt3a9cf8d88bdcbd9c) da Nusa ostaje i posle zimskog roka. Može to da bude i cenkanje, svi mi znamo kako se prodaje polovan auto. Ali ako u januaru treba da platimo paniku, ja bih radije sačekao leto.
 
-Nismo ni navikli na januar. Poslednji put smo u ovom roku ozbiljno kupovali 2023, kada su stigli Trosar, Žoržinjo i Kivior. Trosar je, ne zaboravimo, posle toga rešavao utakmice koje su nas vodile do titule. Dakle, ne mora uvek da bude sto miliona. Nekad je dovoljan pravi čovek u pravom trenutku.
+Nismo ni navikli na januar. Poslednji put smo u ovom roku ozbiljno kupovali 2023, kada su stigli Trosar, Žoržinjo i Kivior. Trosar je, ne zaboravimo, posle toga rešavao utakmice koje su nas vodile [do titule](/blog/arsenal-sampion-posle-22-godine). Dakle, ne mora uvek da bude sto miliona. Nekad je dovoljan pravi čovek u pravom trenutku.
 
 ## A špic? Pa imamo ga
 
-Čitam da nam treba i napadač. Meni to nema smisla. Do gostovanja Palasu, Đokeres je ove sezone u ligi počeo samo dve utakmice. Nije dao nijedan gol u prvenstvu, to stoji i to ne krijem. Ali u Ligi šampiona, kad je dobijao šansu, pogađao je protiv Slavije, Dortmunda i Reala.
+Čitam da nam treba i napadač. Meni to nema smisla. Do [gostovanja Palasu](/blog/arsenal-kristal-palas-najava-djokeres-pitbul), Đokeres je ove sezone u ligi počeo samo dve utakmice. Nije dao nijedan gol u prvenstvu, to stoji i to ne krijem. Ali u Ligi šampiona, kad je dobijao šansu, pogađao je protiv Slavije, Dortmunda i [Reala](/blog/arsenal-real-debakl-emirejts-hladan-tus).
 
 Prvo neka čovek dobije pet, šest utakmica zaredom od prvog minuta. Ako ni tada ne krene, na leto možemo da pričamo. Kupovati novog špica dok ti jedan sedi na klupi i grize ogradu, to je bacanje para.
 

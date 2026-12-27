@@ -4,6 +4,7 @@
 
 - Postovi bez naslovne slike dobijaju karticu sa naslovom (i rezultatom, polje `score`) za deljenje linka, na SR/EN/DE.
 - Dodata `twitter:card` oznaka za velike slike.
+- Uz svaki tekst stoje "Najnovije" i "Procitaj i ovo", a tekstovi od septembra imaju linkove jedan ka drugom (SR/EN/DE).
 - Prvi tekst u rubrici Vesti posle aprila: `arsenal-januar-prelazni-rok-krilo-ne-spic`.
 
 ## 2026-12-02

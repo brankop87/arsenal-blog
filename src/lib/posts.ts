@@ -99,6 +99,24 @@ export function getPostsByCategory(cat: string): PostMeta[] {
   return getAllPosts().filter((p) => p.category === cat)
 }
 
+// Sta citalac moze dalje da cita. Racuna se pri svakom build-u, pa i stari tekstovi
+// sami dobijaju nove: `latest` su najnoviji, `nearby` tekstovi iz istog perioda.
+export function getReadMore(slug: string, count = 3): { latest: PostMeta[]; nearby: PostMeta[] } {
+  const all = getAllPosts()
+  const time = (p: PostMeta) => new Date(p.publishedAt || p.date).getTime()
+  const current = all.find((p) => p.slug === slug)
+  const others = all.filter((p) => p.slug !== slug)
+  const latest = others.slice(0, count)
+  if (!current) return { latest, nearby: [] }
+
+  const nearby = others
+    .slice(count)
+    .sort((a, b) => Math.abs(time(a) - time(current)) - Math.abs(time(b) - time(current)))
+    .slice(0, count)
+
+  return { latest, nearby }
+}
+
 export async function getPostBySlug(slug: string): Promise<Post | null> {
   const filepath = path.join(postsDir, `${slug}.md`)
   if (!fs.existsSync(filepath)) return null

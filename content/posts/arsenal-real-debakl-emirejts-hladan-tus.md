@@ -23,7 +23,7 @@ Arteta posle utakmice nije bežao od istine. [Rekao je](https://www.arsenal.com/
 
 ## Crni niz mora da se prekine u nedelju
 
-Šest utakmica zaredom bez pobede, prvi put od novembra 2019. i vremena Unaija Emerija. Poslednja pobeda bila je ona protiv Hala, 7. novembra. To više nije loš trenutak, to je niz koji traži odgovor. U Ligi šampiona smo deveti, Real je sa šest pobeda iz šest mečeva već prošao u osminu finala, ali Evropa sada može da sačeka. U nedelju na Emirejts dolazi Bournemouth, i to je utakmica koju moramo da dobijemo, kako god.
+Šest utakmica zaredom bez pobede, prvi put od novembra 2019. i vremena Unaija Emerija. Poslednja pobeda bila je ona [protiv Hala](/blog/arsenal-niz-konsa-djokeres-hall), 7. novembra. To više nije loš trenutak, to je niz koji traži odgovor. U Ligi šampiona smo deveti, Real je sa šest pobeda iz šest mečeva već prošao u osminu finala, ali Evropa sada može da sačeka. U nedelju na Emirejts dolazi [Bournemouth](/blog/arsenal-bournemouth-4-1-kraj-crnog-niza), i to je utakmica koju moramo da dobijemo, kako god.
 
 Arteti je, po meni, vreme da mu dođe u glavu jedna stvar: Đokeres mora da rastura. On je i protiv Reala pogodio, i on mora da bude prva lopta u napadu, a ne rešenje za poslednjih pola sata. A ofanzivni igrači oko njega moraju da dobiju slobodu da pokažu talenat, a ne da igraju kao da im je neko vezao noge. Kad su navijači u prvom poluvremenu zviždali posle još jednog kratko izvedenog kornera, to nije bila mržnja prema ekipi — to je bio vapaj za malo hrabrosti. Kad je Rajs uzeo loptu i ubacio u šesnaesterac, Đokeres je postigao gol.
 

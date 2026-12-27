@@ -24,7 +24,7 @@ Unter Roberto De Zerbi hat sich Tottenham gefangen und kommt nicht als Mannschaf
 
 Arteta nennt das Derby „das schönste Spiel der Saison“, fügt aber sofort hinzu, dass wir uns den Sieg auf dem Platz wieder erarbeiten müssen. [Genau das ist der richtige Maßstab für dieses Spiel](https://www.thestar.com.my/sport/football/2026/12/04/soccer-arsenal039s-wobble-gives-revived-spurs-derby-belief): Geschichte und Tabelle sind auf unserer Seite, aber niemand schenkt uns drei Punkte, weil wir letzte Saison gefeiert haben oder weil wir noch immer den ersten Platz halten.
 
-Das Derby steigt am Sonntag, dem 6. Dezember, um 17:30 Uhr deutscher Zeit. Wir haben Gründe, nervös zu sein, aber auch alles, was wir brauchen, um die Stimmung zu drehen: Qualität, Charakter und einen Stürmer, der seine Serie sucht. Jetzt ist es Zeit, dass die Suche ein Ende hat. Dass Gyökeres seine Minuten nutzt, Ødegaard diesen Pass findet und die Flügel aufhören, ein Fragezeichen zu sein. COYG.
+[Das Derby steigt am Sonntag](/de/blog/arsenal-totenhem-remi-kriza-medju-topdzijama), dem 6. Dezember, um 17:30 Uhr deutscher Zeit. Wir haben Gründe, nervös zu sein, aber auch alles, was wir brauchen, um die Stimmung zu drehen: Qualität, Charakter und einen Stürmer, der seine Serie sucht. Jetzt ist es Zeit, dass die Suche ein Ende hat. Dass Gyökeres seine Minuten nutzt, Ødegaard diesen Pass findet und die Flügel aufhören, ein Fragezeichen zu sein. COYG.
 
 _Foto: Beitrag von [Declan Rice auf Instagram](https://www.instagram.com/p/Df7rhbvIc6B/), angezeigt über die eingebettete Instagram-Ansicht._
 

@@ -28,7 +28,7 @@ Iza njega je Konsa upisao jos jednu ozbiljnu partiju i jos jednu pobedu. Novo po
 
 Na kraju se pisu tri boda i pobeda na pocetku evropske price. Mozda je rezultat mali, ali poruka nije. Arsenal ume da dominira i kada mreza nece odmah da se otvori. Arsenal ume da ostane strpljiv. I Arsenal sada ima kapitena koji jednim udarcem ume da presece celo vece.
 
-Sada sledi Premijer liga i gostovanje Sunderlandu. Neka se niz nastavi.
+Sada sledi Premijer liga i [gostovanje Sunderlandu](/blog/arsenal-sunderland-ipswich-raya-bruno-dowman). Neka se niz nastavi.
 
 Pratite nas za sledeci tekst i sve sto dolazi.
 

@@ -12,7 +12,7 @@ featured: true
 coverImage: "/media/arsenal/emirates-stadium-ucl-night-cover.jpg"
 ---
 
-Veceras se Liga sampiona vraca na Emirate, a sa njom i ona posebna nervoza koja ne mora da bude panika. Arsenal docekuje Lil u drugom kolu faze lige, posle one teske, ali zrele pobede u Napulju. Nije bilo vatrometa, nije bilo pet golova i cirkusa, ali bilo je ono sto ozbiljna ekipa mora da ima u Evropi: mir kada ne ide, koncentracija kada protivnik ceka gresku i jedan trenutak kvaliteta koji resava utakmicu.
+Veceras se Liga sampiona vraca na Emirate, a sa njom i ona posebna nervoza koja ne mora da bude panika. Arsenal docekuje Lil u drugom kolu faze lige, posle one teske, ali zrele [pobede u Napulju](/blog/arsenal-napoli-odegaard-maradona-tri-boda). Nije bilo vatrometa, nije bilo pet golova i cirkusa, ali bilo je ono sto ozbiljna ekipa mora da ima u Evropi: mir kada ne ide, koncentracija kada protivnik ceka gresku i jedan trenutak kvaliteta koji resava utakmicu.
 
 Sada dolazi Lil. Ne Real, ne Bajern, ne ime koje samo od sebe zategne stomak, ali bas zato opasno. Takve utakmice umeju da budu zamka. Na papiru si bolji, kod kuce si, atmosfera te nosi, svi ocekuju da se upisu tri boda i da se krene dalje. A Evropa obozava kada neko pomisli da je posao vec uradjen.
 

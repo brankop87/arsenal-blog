@@ -28,7 +28,7 @@ Deshalb denke ich auch an das alte Arsenal nach dem Titel der Invincibles zurüc
 
 Es gibt noch Arbeit. Tzolis hat vielversprechend begonnen, aber die Gegner lesen ihn immer besser, und er braucht Zeit, um neue Lösungen zu finden. Gyökeres sucht seine Tore. Gegen einen tiefen Block gehen uns noch immer die Ideen aus. Nichts davon löscht aus, was diese Serie sagt: Arsenal wächst, wird stärker und lernt zu gewinnen, auch wenn das Spiel nicht schön ist.
 
-City liegt sechs Punkte zurück. Vor uns steht die Länderspielpause, danach geht die Saison mit neuen Prüfungen weiter. Bis dahin genießen wir diesen Blick auf die Tabelle, und vergessen wir nicht, dass diese Mannschaft ihre Arbeit noch nicht beendet hat.
+City liegt sechs Punkte zurück. Vor uns steht die Länderspielpause, danach geht die Saison mit [neuen Prüfungen](/de/blog/arsenal-totenhem-derbi-odgovor-djokeres-krila) weiter. Bis dahin genießen wir diesen Blick auf die Tabelle, und vergessen wir nicht, dass diese Mannschaft ihre Arbeit noch nicht beendet hat.
 
 Wir sind da. Weiter geht's. Unterstützt eure Gunners.
 

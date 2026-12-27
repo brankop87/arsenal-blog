@@ -4,10 +4,11 @@ import { de, enUS } from 'date-fns/locale'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import PostCard from '@/components/PostCard'
+import LatestStories from '@/components/LatestStories'
 import SubscribeForm from '@/components/SubscribeForm'
 import { getCategoryLabel } from '@/lib/categories'
 import { getCategoryTheme, getFallbackCoverBackground } from '@/lib/postTheme'
-import { getAllPosts, getLocalizedPostContent, getPostBySlug, localizePost, localizePostMeta } from '@/lib/posts'
+import { getLocalizedPostContent, getPostBySlug, getReadMore, localizePost, localizePostMeta } from '@/lib/posts'
 import { getUi, Locale } from '@/lib/i18n'
 
 type Props = {
@@ -23,8 +24,9 @@ export default async function LocalizedBlogPostPage({ slug, locale }: Props) {
   const localizedContentHtml = await getLocalizedPostContent(slug, locale)
   const articleContentHtml = localizedContentHtml ?? rawPost.contentHtml
   const ui = getUi(locale)
-  const all = getAllPosts().map((item) => localizePostMeta(item, locale))
-  const related = all.filter((p) => p.slug !== post.slug && p.category === post.category).slice(0, 3)
+  const readMore = getReadMore(post.slug)
+  const latest = readMore.latest.map((item) => localizePostMeta(item, locale))
+  const related = readMore.nearby.map((item) => localizePostMeta(item, locale))
   const catLabel = getCategoryLabel(post.category, locale)
   const theme = getCategoryTheme(post.category)
 
@@ -96,7 +98,7 @@ export default async function LocalizedBlogPostPage({ slug, locale }: Props) {
               <SubscribeForm locale={locale} />
             </article>
 
-            <aside style={{ display: 'grid', alignContent: 'start', gap: '1rem' }}>
+            <aside style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
               <div style={{ padding: '1.5rem', borderRadius: '24px', border: '1px solid rgba(255,255,255,0.06)', background: 'linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015))' }}>
                 <div style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 700, fontSize: '0.68rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#C4A35A', marginBottom: '0.75rem' }}>
                   {ui.blog.about}
@@ -116,6 +118,7 @@ export default async function LocalizedBlogPostPage({ slug, locale }: Props) {
                   </div>
                 </div>
               </div>
+              <LatestStories posts={latest} locale={locale} accent={theme.accent} />
             </aside>
           </div>
         </div>
@@ -139,6 +142,7 @@ export default async function LocalizedBlogPostPage({ slug, locale }: Props) {
       <style>{`
         @media (max-width: 980px) {
           .article-layout { grid-template-columns: 1fr !important; }
+          .latest-stories { position: static !important; }
         }
       `}</style>
     </>

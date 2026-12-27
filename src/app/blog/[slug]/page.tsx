@@ -1,10 +1,12 @@
-﻿import { getPostBySlug, getAllPosts, categoryLabels } from '@/lib/posts'
+﻿import { getPostBySlug, getAllPosts, getReadMore, categoryLabels } from '@/lib/posts'
+import { getUi } from '@/lib/i18n'
 import { getShareMetadata } from '@/lib/shareImage'
 import { getCategoryTheme, getFallbackCoverBackground } from '@/lib/postTheme'
 import { notFound } from 'next/navigation'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import PostCard from '@/components/PostCard'
+import LatestStories from '@/components/LatestStories'
 import SubscribeForm from '@/components/SubscribeForm'
 import InstagramPostEmbed from '@/components/InstagramPostEmbed'
 import { format } from 'date-fns'
@@ -37,8 +39,7 @@ export default async function BlogPostPage({ params }: Props) {
   const post = await getPostBySlug(slug)
   if (!post) notFound()
 
-  const all = getAllPosts()
-  const related = all.filter((p) => p.slug !== post.slug && p.category === post.category).slice(0, 3)
+  const { latest, nearby: related } = getReadMore(post.slug)
   const catLabel = categoryLabels[post.category]?.sr ?? post.category
   const theme = getCategoryTheme(post.category)
 
@@ -102,7 +103,7 @@ export default async function BlogPostPage({ params }: Props) {
               <SubscribeForm locale="sr" />
             </article>
 
-            <aside style={{ display: 'grid', alignContent: 'start', gap: '1rem' }}>
+            <aside style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
               <div style={{ padding: '1.5rem', borderRadius: '24px', border: '1px solid rgba(255,255,255,0.06)', background: 'linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015))' }}>
                 <div style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 700, fontSize: '0.68rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#C4A35A', marginBottom: '0.75rem' }}>
                   O tekstu
@@ -122,6 +123,7 @@ export default async function BlogPostPage({ params }: Props) {
                   </div>
                 </div>
               </div>
+              <LatestStories posts={latest} locale="sr" accent={theme.accent} />
             </aside>
           </div>
         </div>
@@ -131,7 +133,7 @@ export default async function BlogPostPage({ params }: Props) {
             <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: '3rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '0.85rem' }}>
                 <span style={{ display: 'block', width: '36px', height: '3px', background: theme.accent, flexShrink: 0 }} />
-                <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 700, fontSize: '0.7rem', letterSpacing: '0.22em', textTransform: 'uppercase', color: theme.accent }}>Slicni tekstovi</span>
+                <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 700, fontSize: '0.7rem', letterSpacing: '0.22em', textTransform: 'uppercase', color: theme.accent }}>{getUi('sr').blog.related}</span>
               </div>
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(280px,1fr))', gap: '1.5rem' }}>
                 {related.map((p) => <PostCard key={p.slug} post={p} size="medium" />)}
@@ -145,6 +147,7 @@ export default async function BlogPostPage({ params }: Props) {
       <style>{`
         @media (max-width: 980px) {
           .article-layout { grid-template-columns: 1fr !important; }
+          .latest-stories { position: static !important; }
         }
       `}</style>
     </>

@@ -12,7 +12,7 @@ Arteta did not run from the truth after the match. [He said](https://www.arsenal
 
 ## The bad run has to end on Sunday
 
-Six games in a row without a win, for the first time since November 2019 and the days of Unai Emery. The last victory was the one against Hull, on 7 November. This is no longer a bad moment, it is a run that demands an answer. In the Champions League we are ninth, while Real, with six wins from six, are already through to the last 16, but Europe can wait now. On Sunday Bournemouth come to the Emirates, and that is a match we have to win, no matter how.
+Six games in a row without a win, for the first time since November 2019 and the days of Unai Emery. The last victory was the one [against Hull](/en/blog/arsenal-niz-konsa-djokeres-hall), on 7 November. This is no longer a bad moment, it is a run that demands an answer. In the Champions League we are ninth, while Real, with six wins from six, are already through to the last 16, but Europe can wait now. On Sunday [Bournemouth](/en/blog/arsenal-bournemouth-4-1-kraj-crnog-niza) come to the Emirates, and that is a match we have to win, no matter how.
 
 In my view it is time for one thing to get into Arteta's head: Gyökeres has to be let loose to tear teams apart. He scored against Real too, and he has to be the first ball in attack, not a solution for the last half-hour. And the attacking players around him have to be given the freedom to show their talent, instead of playing as if someone had tied their legs. When the fans whistled in the first half after yet another short corner, that was not hatred towards the team, it was a cry for a little courage. When Rice took the ball and put it into the box, Gyökeres scored.
 

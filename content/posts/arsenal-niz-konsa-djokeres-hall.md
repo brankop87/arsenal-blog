@@ -38,7 +38,7 @@ Zato se i setim starog Arsenala posle titule nepobedivih. Junajted nas tada nije
 
 Ima još posla. Tzolis je počeo obećavajuće, ali protivnici ga sve bolje čitaju i treba mu vremena da pronađe nova rešenja. Đokeres traži golove. Protiv dubokog bloka i dalje nam ponestane ideja. Ništa od toga ne briše ono što ovaj niz govori: Arsenal raste, jača i uči da pobeđuje i kada utakmica nije lepa.
 
-Siti je šest bodova iza. Pauza za reprezentacije je pred nama, a posle nje sledi nastavak sezone i novi testovi. Do tada, uživajmo u ovom pogledu na tabelu — i ne zaboravimo da ovaj tim još nije završio svoj posao.
+Siti je šest bodova iza. Pauza za reprezentacije je pred nama, a posle nje sledi nastavak sezone i [novi testovi](/blog/arsenal-totenhem-derbi-odgovor-djokeres-krila). Do tada, uživajmo u ovom pogledu na tabelu — i ne zaboravimo da ovaj tim još nije završio svoj posao.
 
 Tu smo. Idemo dalje. Podržite svoje Topdžije.
 

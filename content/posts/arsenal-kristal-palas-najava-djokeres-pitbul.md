@@ -14,7 +14,7 @@ coverImage: "/media/arsenal/djokeres-selherst-park-maj-2026-cover.jpg"
 
 Novo kolo, ista priča. Opet idemo na ekipu iz donjeg dela tabele i opet nemamo pravo na kiks. Siti je juče odradio svoj posao, dobio Njukasl u gostima sa 2:1 i prišao nam na tri boda. Na nama je da se večeras vratimo tamo gde nam je i mesto: na šest bodova ispred.
 
-Igramo na Selherst parku, od 20 časova po našem vremenu. Na istom onom stadionu na kom smo u maju podigli pehar.
+Igramo na Selherst parku, od 20 časova po našem vremenu. Na istom onom stadionu na kom smo u maju [podigli pehar](/blog/kraj-sezone-sa-pobedom-pehar-je-najzad-kuci).
 
 ## Tabela laže
 
@@ -28,9 +28,9 @@ Ima, doduše, i druga strana. Palas je primio 38 golova, više od svih u ligi, a
 
 ## Arteta, pusti pitbula
 
-Nadam se da Arteta polako shvata da ne treba biti tvrdoglav i da može makar malo da eksperimentiše sa Đokeresom. Preteruje sa držanjem na klupi. Protiv Bornmuta je Šveđanin dobio desetak minuta, protiv Junajteda nijedan.
+Nadam se da Arteta polako shvata da ne treba biti tvrdoglav i da može makar malo da eksperimentiše sa Đokeresom. Preteruje sa držanjem na klupi. [Protiv Bornmuta](/blog/arsenal-bournemouth-4-1-kraj-crnog-niza) je Šveđanin dobio desetak minuta, [protiv Junajteda](/blog/arsenal-junajted-3-2-tri-boda-uz-grc) nijedan.
 
-Da budemo pošteni, u ligi ove sezone još nije dao gol. Ali kako i da ga da kad je u ligi samo dva puta počeo utakmicu? U Ligi šampiona, gde dobija priliku, pogodio je na tri utakmice zaredom: Slaviji, Dortmundu i Realu. Taj čovek je gladan duela i golova.
+Da budemo pošteni, u ligi ove sezone još nije dao gol. Ali kako i da ga da kad je u ligi samo dva puta počeo utakmicu? U Ligi šampiona, gde dobija priliku, pogodio je na tri utakmice zaredom: Slaviji, Dortmundu i [Realu](/blog/arsenal-real-debakl-emirejts-hladan-tus). Taj čovek je gladan duela i golova.
 
 Po prvi put imamo pitbula u špicu. Možda tehnički nije najpotkovaniji, ali grize za svaku loptu i ide do kraja. A baš to nam treba: da njihova zadnja linija nema ni sekundu mira, da počne da greši, da naš presing odradi svoje, i eto velikih prilika. Protiv odbrane koja je primila najviše golova u ligi, a u završnicama redovno puca, teško je zamisliti bolje veče za njega.
 

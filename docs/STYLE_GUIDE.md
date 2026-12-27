@@ -39,6 +39,13 @@ Pravilo: jedan tacan detalj na pravom mestu vredi vise nego tri nabacena jedan z
 
 Duzina: obicno 6-10 pasusa. Ne razvlaciti — svaki pasus mora da nosi novu informaciju ili nov osecaj, ne da ponavlja prethodni.
 
+### Linkovi izmedju tekstova
+
+- Svaki nov tekst ima 2-4 linka ka starijim, na recima koje vec stoje u recenici ("posle Reala smo pisali"). Bez "klikni ovde".
+- Kad izadje izvestaj, u najavi istog meca i u prethodnom izvestaju dodaj link ka njemu.
+- SR ide na `/blog/<slug>`, EN na `/en/blog/<slug>`, DE na `/de/blog/<slug>`.
+- "Najnovije" i "Procitaj i ovo" se pune sami (`getReadMore` u `src/lib/posts.ts`).
+
 ## 5. Jezik
 
 - Ekavica, sa punim dijakriticima (č, ć, š, đ, ž) — to je standard za nove tekstove, osim ako je fajl eksplicitno vec pripremljen drugacije i tako naruceno.

@@ -4,7 +4,7 @@ title: "City ist auf drei Punkte dran: Lasst den Pitbull los"
 
 Neuer Spieltag, gleiche Geschichte. Wieder geht es gegen ein Team aus der unteren Tabellenhälfte, und wieder dürfen wir uns keinen Ausrutscher leisten. City hat gestern seine Arbeit erledigt, 2:1 in Newcastle gewonnen und ist bis auf drei Punkte an uns herangerückt. Heute Abend liegt es an uns, dorthin zurückzukehren, wo wir hingehören: auf sechs Punkte Vorsprung.
 
-Wir spielen im Selhurst Park, Anpfiff ist um 20 Uhr deutscher Zeit. In genau dem Stadion, in dem wir im Mai den Pokal in die Höhe gestemmt haben.
+Wir spielen im Selhurst Park, Anpfiff ist um 20 Uhr deutscher Zeit. In genau dem Stadion, in dem wir im Mai [den Pokal in die Höhe gestemmt](/de/blog/kraj-sezone-sa-pobedom-pehar-je-najzad-kuci) haben.
 
 ## Die Tabelle lügt
 
@@ -18,9 +18,9 @@ Es gibt allerdings auch die andere Seite. Palace hat 38 Gegentore kassiert, mehr
 
 ## Arteta, lass den Pitbull los
 
-Ich hoffe, Arteta begreift langsam, dass man nicht stur sein muss und dass er mit Gyökeres wenigstens ein bisschen experimentieren kann. Er übertreibt es damit, ihn auf der Bank zu lassen. Gegen Bournemouth bekam der Schwede rund zehn Minuten, gegen United keine einzige.
+Ich hoffe, Arteta begreift langsam, dass man nicht stur sein muss und dass er mit Gyökeres wenigstens ein bisschen experimentieren kann. Er übertreibt es damit, ihn auf der Bank zu lassen. [Gegen Bournemouth](/de/blog/arsenal-bournemouth-4-1-kraj-crnog-niza) bekam der Schwede rund zehn Minuten, [gegen United](/de/blog/arsenal-junajted-3-2-tri-boda-uz-grc) keine einzige.
 
-Fairerweise: In der Liga hat er in dieser Saison noch nicht getroffen. Aber wie soll er auch, wenn er dort nur zweimal in der Startelf stand? In der Champions League, wo er seine Chance bekommt, hat er in drei Spielen in Folge getroffen: gegen Slavia, Dortmund und Real. Dieser Mann ist hungrig auf Zweikämpfe und auf Tore.
+Fairerweise: In der Liga hat er in dieser Saison noch nicht getroffen. Aber wie soll er auch, wenn er dort nur zweimal in der Startelf stand? In der Champions League, wo er seine Chance bekommt, hat er in drei Spielen in Folge getroffen: gegen Slavia, Dortmund und [Real](/de/blog/arsenal-real-debakl-emirejts-hladan-tus). Dieser Mann ist hungrig auf Zweikämpfe und auf Tore.
 
 Zum ersten Mal haben wir einen Pitbull im Sturm. Technisch ist er vielleicht nicht der Feinste, aber er beißt um jeden Ball und lässt nicht locker. Und genau das brauchen wir: dass ihre letzte Linie keine Sekunde Ruhe hat, dass sie anfängt, Fehler zu machen, dass unser Pressing seine Arbeit tut, und schon sind die großen Chancen da. Gegen eine Abwehr, die die meisten Gegentore der Liga kassiert hat und in der Schlussphase regelmäßig einbricht, kann man sich kaum einen besseren Abend für ihn vorstellen.
 

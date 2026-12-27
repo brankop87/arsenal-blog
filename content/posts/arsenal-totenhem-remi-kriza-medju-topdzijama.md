@@ -13,7 +13,7 @@ coverImage: ""
 score: "1:1"
 ---
 
-Opet remi. I opet onaj isti osećaj posle poslednjeg zvižduka — da se Arsenal traži, a ne pronalazi. Totenhem 1:1, peti nerešen meč zaredom u svim takmičenjima, i bod koji smo morali da otimamo umesto da ga podignemo kao nešto što nam pripada. Nešto ovoj ekipi fali. To je očigledno. Možda protivnici ulaze jače u duele znajući da igraju protiv šampiona i da je ovo utakmica sezone za njih. Možda je stvar u nama. Šta god da je u pitanju, rešenje mora da pronađe Arteta.
+Opet remi. I opet onaj isti osećaj posle poslednjeg zvižduka — da se Arsenal traži, a ne pronalazi. Totenhem 1:1, [peti nerešen meč zaredom](/blog/arsenal-totenhem-derbi-odgovor-djokeres-krila) u svim takmičenjima, i bod koji smo morali da otimamo umesto da ga podignemo kao nešto što nam pripada. Nešto ovoj ekipi fali. To je očigledno. Možda protivnici ulaze jače u duele znajući da igraju protiv šampiona i da je ovo utakmica sezone za njih. Možda je stvar u nama. Šta god da je u pitanju, rešenje mora da pronađe Arteta.
 
 Derbi je počeo onako kako smo se plašili. Imali smo periode u kojima smo vladali prvim poluvremenom, a onda je u 37. minutu Kudus akrobatskim udarcem posle Robertsonovog centaršuta poslao Totenhem na odmor sa vođstvom. Kalafiori je pred kraj poluvremena imao i gol poništen zbog ofsajda. Raja nas je tokom utakmice čuvao protiv Tonalija i Medisona, i bez njega bi priča mogla da bude mnogo ružnija. Odgovor je stigao tek u 74. minutu, i to iz prekida: Rajs je ubacio sjajan slobodnjak, a Gabrijel glavom vratio Arsenal u utakmicu. Rajs i slobodnjaci, opet. Nisu sve navike nestale.
 
@@ -23,13 +23,13 @@ Budimo ipak pošteni: ovaj bod nije bio samo stvar karaktera. Samo nekoliko minu
 
 Na krilima je ista slika kao i prethodnih nedelja. Madueke je ponovo bio mlak — bez prave odlučnosti u duelu, bez onog prodora posle kog se blok raspadne. Krilo u Arsenalovom sistemu mora da bude pretnja, a ovo trenutno nije to, koliko god da nam je teško da to kažemo. Ni Haverc nije doneo ono što je trebalo. Počeo je kao napadač i ostao nežan, bez oštrine koja je bila potrebna protiv ekipe koja je ulazila u svaki kontakt. Upravo ta oštrina, ona zbog koje su nas se protivnici plašili, polako počinje da fali.
 
-Razlika se osetila kada je Arteta u 62. minutu napravio trostruku izmenu i uveo Đokeresa, Merina i Inkapijea. Đokeres je ubrzo naterao Kinskog na odbranu, ali još važnije — doneo je ono čega do tada nije bilo: napadača koji gura štopere, traži kontakt i ne odustaje od lopte. Po meni je baš on bio igrač koji je doneo titulu, i sada je čovek koji može da trgne ovaj Arsenal. Kakav god da mu je dan, mora da bude na terenu.
+Razlika se osetila kada je Arteta u 62. minutu napravio trostruku izmenu i uveo Đokeresa, Merina i Inkapijea. Đokeres je ubrzo naterao Kinskog na odbranu, ali još važnije — doneo je ono čega do tada nije bilo: napadača koji gura štopere, traži kontakt i ne odustaje od lopte. Po meni je baš on bio igrač koji je [doneo titulu](/blog/arsenal-sampion-posle-22-godine), i sada je čovek koji može da trgne ovaj Arsenal. Kakav god da mu je dan, mora da bude na terenu.
 
 A onda je u 70. minutu umesto Maduekea ušao Maks Dauman, i odjednom su lopte koje je dirao izgledale opasnije. Njegov rad u Totenhemovom šesnaestercu otvorio je situaciju iz koje je Đokeres šutirao na Kinskog. Šesnaest mu je godina i niko ne traži da na njega natovarimo sezonu. Ali kad dete na derbiju deluje odlučnije od krila koje je tu da pravi razliku, to je poruka. Mora se koristiti, makar i u dozama.
 
 Arteta posle meča nije glumio zadovoljstvo. [Rekao je](https://sports.yahoo.com/soccer/articles/lost-one-game-arteta-responds-193400998.html) da su se spremali za tri boda i da se po licima igrača vidi da ne slave bod. Priznao je i ono što smo svi gledali — da je ekipi falilo pretnje, posebno kroz pojedine pozicije. Ali je odmah podsetio i na drugu stranu priče: od Community Shielda u avgustu Arsenal je izgubio samo jednu utakmicu. „Recite mi koja je ekipa u Evropi to uradila?“ Ima tu istine, ovo nije ekipa u raspadu. Ali niz bez poraza nije isto što i niz pobeda, a pet remija zaredom ne može da se objasni samo time da je svima postalo teže da pobede.
 
-Nije izgubljeno, i to je dobro. Vratili smo se, kao što to ova ekipa uvek uradi. Samo, mora bolje. A predaha praktično nema: već u sredu, 9. decembra, u 21 čas po našem vremenu, na Emirejts u šestom kolu Lige šampiona dolazi Real Madrid. Bolja prilika da se prekine niz remija ne postoji. Ni veći test.
+Nije izgubljeno, i to je dobro. Vratili smo se, kao što to ova ekipa uvek uradi. Samo, mora bolje. A predaha praktično nema: već u sredu, 9. decembra, u 21 čas po našem vremenu, na Emirejts u šestom kolu Lige šampiona dolazi [Real Madrid](/blog/arsenal-real-debakl-emirejts-hladan-tus). Bolja prilika da se prekine niz remija ne postoji. Ni veći test.
 
 Na vrhu smo. Još nismo pronašli sebe. U sredu je vreme. COYG.
 

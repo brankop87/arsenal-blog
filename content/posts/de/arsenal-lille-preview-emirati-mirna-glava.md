@@ -2,7 +2,7 @@
 title: "Ein Abend für kühle Köpfe: Lille kommt ins Emirates"
 ---
 
-Die Champions League kehrt heute Abend ins Emirates zurück, und mit ihr dieses besondere Gefühl von Anspannung, das nicht zur Panik werden muss. Arsenal empfängt Lille am zweiten Spieltag der Ligaphase, nach diesem schweren, aber reifen Sieg in Neapel. Es gab kein Feuerwerk, kein Fünf-Tore-Spektakel, aber es gab genau das, was eine ernsthafte europäische Mannschaft braucht: Ruhe, wenn das Spiel nicht aufgeht, Konzentration, wenn der Gegner auf einen Fehler wartet, und einen Moment Qualität, der die Partie entscheidet.
+Die Champions League kehrt heute Abend ins Emirates zurück, und mit ihr dieses besondere Gefühl von Anspannung, das nicht zur Panik werden muss. Arsenal empfängt Lille am zweiten Spieltag der Ligaphase, nach diesem schweren, aber reifen [Sieg in Neapel](/de/blog/arsenal-napoli-odegaard-maradona-tri-boda). Es gab kein Feuerwerk, kein Fünf-Tore-Spektakel, aber es gab genau das, was eine ernsthafte europäische Mannschaft braucht: Ruhe, wenn das Spiel nicht aufgeht, Konzentration, wenn der Gegner auf einen Fehler wartet, und einen Moment Qualität, der die Partie entscheidet.
 
 Jetzt kommt Lille. Nicht Real Madrid, nicht Bayern, kein Name, der allein schon den Magen zusammenzieht, und genau deshalb ist es gefährlich. Solche Spiele können Fallen sein. Auf dem Papier bist du besser, du spielst zu Hause, die Atmosphäre trägt dich, alle erwarten drei Punkte und den nächsten Schritt. Europa liebt es, genau den Moment zu bestrafen, in dem jemand glaubt, die Arbeit sei schon erledigt.
 

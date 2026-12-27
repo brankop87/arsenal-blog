@@ -13,7 +13,7 @@ coverImage: ""
 score: "4:1"
 ---
 
-Posle Reala smo napisali da je hladan tuš možda došao u pravo vreme. Četiri dana kasnije, Arsenal je dao odgovor: 4:1 protiv Bournemoutha na Emirejtsu, kraj niza od šest utakmica bez pobede i ponovo šest bodova prednosti na vrhu tabele. Nije sve bilo savršeno, i to ćemo reći. Ali ovo je bila prva utakmica posle dugo vremena u kojoj je Arsenal ličio na sebe — miran, siguran i nemilosrdan kada je trebalo.
+[Posle Reala smo napisali](/blog/arsenal-real-debakl-emirejts-hladan-tus) da je hladan tuš možda došao u pravo vreme. Četiri dana kasnije, Arsenal je dao odgovor: 4:1 protiv Bournemoutha na Emirejtsu, kraj niza od šest utakmica bez pobede i ponovo šest bodova prednosti na vrhu tabele. Nije sve bilo savršeno, i to ćemo reći. Ali ovo je bila prva utakmica posle dugo vremena u kojoj je Arsenal ličio na sebe — miran, siguran i nemilosrdan kada je trebalo.
 
 Počelo je onako kako smo se nadali. Tzolis je u devetom minutu ušao u šesnaesterac, Tajler Adams ga je oborio, a Haverc je sigurno pretvorio penal u vođstvo. Onda je stigao onaj poznati strah. U 32. minutu Džejms Hil je, potpuno sam u šesnaestercu, glavom posle slobodnjaka izjednačio. Opet gol iz prekida, opet nečuvan igrač. Na poluvreme se otišlo sa 1:1, i na stadionu se osećala nervoza. Arteta to posle meča nije krio: rekao je da se oko stadiona osećala nervoza zbog onoga što se dešavalo prethodnih nedelja i da je prvo poluvreme imalo i trenutke sumnje.
 
@@ -29,7 +29,7 @@ Ono što nam se nije svidelo jeste da je Đokeres ponovo počeo na klupi. Ušao 
 
 I dalje primamo golove iz prekida, i to je stvar koju Arteta mora da reši pre nego što nas ponovo skupo košta. Hil je bio sam u šesnaestercu, kao da je to nešto normalno. Za ekipu koja je titulu gradila na odbrani i prekidima, to ne sme da postane navika.
 
-Ali vikend je ponovo bio naš. Siti je u subotu na Etihadu odigrao 3:3 sa Čelzijem, pa je Arsenal sa 34 boda šest bodova ispred Sitija. „Veoma smo srećni što smo prvi za Božić“, rekao je Arteta, ali je odmah dodao da ćemo morati da pronađemo nove nivoe i nove načine da budemo bolji od protivnika. Ekipa sada ima redak mirni nedeljni ritam: dva slobodna dana, pa priprema za Mančester junajted, koji u nedelju, 20. decembra, dolazi na Emirejts. Arteta je rekao da treba „resetovati, vratiti energiju i iskoristiti dobar osećaj“ koji ekipa sada ima.
+Ali vikend je ponovo bio naš. Siti je u subotu na Etihadu odigrao 3:3 sa Čelzijem, pa je Arsenal sa 34 boda šest bodova ispred Sitija. „Veoma smo srećni što smo prvi za Božić“, rekao je Arteta, ali je odmah dodao da ćemo morati da pronađemo nove nivoe i nove načine da budemo bolji od protivnika. Ekipa sada ima redak mirni nedeljni ritam: dva slobodna dana, pa priprema za [Mančester junajted](/blog/arsenal-junajted-3-2-tri-boda-uz-grc), koji u nedelju, 20. decembra, dolazi na Emirejts. Arteta je rekao da treba „resetovati, vratiti energiju i iskoristiti dobar osećaj“ koji ekipa sada ima.
 
 Crni niz je prekinut. Sablja je ponovo naoštrena. Sada je samo treba držati oštrom. COYG.
 

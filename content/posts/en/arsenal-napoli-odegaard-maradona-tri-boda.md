@@ -18,7 +18,7 @@ Behind him, Konsa produced another serious display and another win. The new sign
 
 In the end, it is three points and a winning start to the European campaign. The score may be small, but the message is not. Arsenal can dominate even when the net does not open immediately. Arsenal can stay patient. And Arsenal now have a captain who can cut through an entire night with one strike.
 
-Next comes the Premier League and a trip to Sunderland. Let the run continue.
+Next comes the Premier League and a [trip to Sunderland](/en/blog/arsenal-sunderland-ipswich-raya-bruno-dowman). Let the run continue.
 
 Follow us for the next piece and everything that comes next.
 

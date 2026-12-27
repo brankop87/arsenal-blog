@@ -28,7 +28,7 @@ That is why I also think back to the old Arsenal after the Invincibles' title. U
 
 There is still work to do. Tzolis started promisingly, but opponents are reading him better and better, and he needs time to find new solutions. Gyökeres is looking for goals. Against a deep block we still run out of ideas. None of that erases what this run is telling us: Arsenal are growing, getting stronger and learning to win even when the match is not pretty.
 
-City are six points behind. The international break is ahead of us, and after it the season continues with new tests. Until then, let's enjoy this view of the table, and let's not forget that this team has not finished its job yet.
+City are six points behind. The international break is ahead of us, and after it the season continues with [new tests](/en/blog/arsenal-totenhem-derbi-odgovor-djokeres-krila). Until then, let's enjoy this view of the table, and let's not forget that this team has not finished its job yet.
 
 We are here. On we go. Support your Gunners.
 

@@ -2,7 +2,7 @@
 title: "A night for calm heads: Lille come to the Emirates"
 ---
 
-The Champions League returns to the Emirates tonight, and with it comes that particular kind of tension that does not have to become panic. Arsenal host Lille in the second round of the league phase, after that hard but mature win in Naples. There were no fireworks, no five-goal circus, but there was what a serious European side needs: calm when the game refuses to open, concentration when the opponent waits for a mistake, and one moment of quality to decide it.
+The Champions League returns to the Emirates tonight, and with it comes that particular kind of tension that does not have to become panic. Arsenal host Lille in the second round of the league phase, after that hard but mature [win in Naples](/en/blog/arsenal-napoli-odegaard-maradona-tri-boda). There were no fireworks, no five-goal circus, but there was what a serious European side needs: calm when the game refuses to open, concentration when the opponent waits for a mistake, and one moment of quality to decide it.
 
 Now Lille arrive. Not Real Madrid, not Bayern, not a name that tightens the stomach by itself, and that is exactly why this is dangerous. These matches can be traps. On paper you are better, you are at home, the atmosphere carries you, everyone expects three points and a clean step forward. Europe loves nothing more than punishing the moment someone thinks the job is already done.
 
