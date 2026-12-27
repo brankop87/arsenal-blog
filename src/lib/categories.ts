@@ -33,6 +33,14 @@ export const categoryLabels: Record<Category, { sr: string; en: string; de: stri
   },
 }
 
+// Rubrike bez tekstova: ne prikazuju se u meniju, na naslovnoj, u footeru ni u sitemapu.
+// Kad u rubrici bude post, samo je ukloni odavde.
+const hiddenCategories: Category[] = ['treninzi']
+
+export const visibleCategories = (Object.keys(categoryLabels) as Category[]).filter(
+  (category) => !hiddenCategories.includes(category),
+)
+
 export const localizedCategorySegments = Object.fromEntries(
   Object.entries(categoryLabels).flatMap(([key, value]) => [
     [value.segmentEn, key as Category],

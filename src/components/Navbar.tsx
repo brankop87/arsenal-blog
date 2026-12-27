@@ -2,7 +2,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useState } from 'react'
-import { Category, getCategoryLabel, getCategorySegment, localizedCategorySegments } from '@/lib/categories'
+import { Category, getCategoryLabel, getCategorySegment, localizedCategorySegments, visibleCategories } from '@/lib/categories'
 import { Locale, getUi, localePrefix, localizedCategoryRoot, supportedLocales } from '@/lib/i18n'
 
 const categories: Category[] = ['utakmice', 'treninzi', 'takmicenja', 'vesti']
@@ -94,7 +94,7 @@ export default function Navbar({ locale = 'sr' }: Props) {
         </Link>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '1.75rem' }} className="nav-desktop">
-          {categories.map((category) => {
+          {visibleCategories.map((category) => {
             const href = `${prefix}/${localizedCategoryRoot(locale)}/${getCategorySegment(category, locale)}`
             return (
               <Link
@@ -149,7 +149,7 @@ export default function Navbar({ locale = 'sr' }: Props) {
 
       {open && (
         <div style={{ background: 'rgba(12,12,12,0.98)', borderTop: '1px solid rgba(255,255,255,0.06)', padding: '0.75rem 1.5rem 1.25rem' }}>
-          {categories.map((category) => {
+          {visibleCategories.map((category) => {
             const href = `${prefix}/${localizedCategoryRoot(locale)}/${getCategorySegment(category, locale)}`
             return (
               <Link

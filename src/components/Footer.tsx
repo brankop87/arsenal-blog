@@ -1,8 +1,7 @@
 import Link from 'next/link'
-import { Category, getCategoryLabel, getCategorySegment } from '@/lib/categories'
+import { getCategoryLabel, getCategorySegment, visibleCategories } from '@/lib/categories'
 import { Locale, getUi, localePrefix, localizedCategoryRoot } from '@/lib/i18n'
 
-const categories: Category[] = ['utakmice', 'treninzi', 'takmicenja', 'vesti']
 
 type Props = {
   locale?: Locale
@@ -26,7 +25,7 @@ export default function Footer({ locale = 'sr' }: Props) {
 
         <div>
           <div style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, fontSize: '0.72rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: '#EF0107', marginBottom: '1rem' }}>{ui.footer.sections}</div>
-          {categories.map((category) => (
+          {visibleCategories.map((category) => (
             <Link
               key={category}
               href={`${prefix}/${localizedCategoryRoot(locale)}/${getCategorySegment(category, locale)}`}

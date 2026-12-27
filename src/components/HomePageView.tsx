@@ -1,4 +1,4 @@
-import { Category, getCategoryLabel } from '@/lib/categories'
+import { getCategoryLabel, visibleCategories } from '@/lib/categories'
 import { Locale, getUi, localePrefix } from '@/lib/i18n'
 import { PostMeta } from '@/lib/posts'
 import PostCard from '@/components/PostCard'
@@ -12,7 +12,6 @@ type Props = {
   all: PostMeta[]
 }
 
-const categories: Category[] = ['utakmice', 'treninzi', 'takmicenja', 'vesti']
 
 export default function HomePageView({ locale, all }: Props) {
   const ui = getUi(locale)
@@ -20,7 +19,7 @@ export default function HomePageView({ locale, all }: Props) {
   const latest = all.filter((p) => p.slug !== featured?.slug).slice(0, 4)
   const spotlight = latest.slice(0, 2)
   const feed = all.filter((p) => p.slug !== featured?.slug && !spotlight.some((item) => item.slug === p.slug)).slice(0, 6)
-  const counts = Object.fromEntries(categories.map((c) => [c, all.filter((p) => p.category === c).length]))
+  const counts = Object.fromEntries(visibleCategories.map((c) => [c, all.filter((p) => p.category === c).length]))
   const sidebarLead = latest[0]
   const sidebarNotes = latest.slice(1, 3)
 
@@ -120,7 +119,7 @@ export default function HomePageView({ locale, all }: Props) {
               <span style={{ display: 'block', width: '38px', height: '3px', background: '#9C824A', flexShrink: 0 }} />
               <span style={{ fontFamily: "'Barlow Condensed',sans-serif", fontWeight: 700, fontSize: '0.7rem', letterSpacing: '0.24em', textTransform: 'uppercase', color: '#9C824A' }}>{ui.home.categories}</span>
             </div>
-            <CategoryGrid categories={categories} counts={counts} locale={locale} />
+            <CategoryGrid categories={visibleCategories} counts={counts} locale={locale} />
           </div>
         </section>
 

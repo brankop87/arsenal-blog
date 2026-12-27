@@ -1,6 +1,6 @@
 ﻿import type { MetadataRoute } from 'next'
 import { getAllPosts } from '@/lib/posts'
-import { categoryLabels } from '@/lib/categories'
+import { categoryLabels, visibleCategories } from '@/lib/categories'
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.cannonculture.com'
 
@@ -32,9 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ]
   })
 
-  const categoryEntries: MetadataRoute.Sitemap = (
-    Object.keys(categoryLabels) as Array<keyof typeof categoryLabels>
-  ).flatMap((cat) => [
+  const categoryEntries: MetadataRoute.Sitemap = visibleCategories.flatMap((cat) => [
     { url: `${BASE}/kategorije/${cat}`, changeFrequency: 'weekly', priority: 0.6 },
     { url: `${BASE}/en/categories/${categoryLabels[cat].segmentEn}`, changeFrequency: 'weekly', priority: 0.5 },
     { url: `${BASE}/de/categories/${categoryLabels[cat].segmentDe}`, changeFrequency: 'weekly', priority: 0.5 },

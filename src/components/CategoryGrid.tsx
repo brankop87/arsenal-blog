@@ -12,7 +12,7 @@ export default function CategoryGrid({ categories, counts, locale = 'sr' }: Prop
   const categoryRoot = localizedCategoryRoot(locale)
 
   return (
-    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: '1rem' }} className="cat-grid">
+    <div style={{ display: 'grid', gridTemplateColumns: `repeat(${categories.length},1fr)`, gap: '1rem' }} className="cat-grid">
       {categories.map((cat) => {
         const theme = getCategoryTheme(cat)
         const href = `${prefix}/${categoryRoot}/${getCategorySegment(cat, locale)}`
