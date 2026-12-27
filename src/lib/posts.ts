@@ -7,7 +7,6 @@ import remarkRehype from 'remark-rehype'
 import rehypeStringify from 'rehype-stringify'
 import { Category, categoryLabels } from './categories'
 import { Locale } from './i18n'
-import type { CoverTextData, MatchData } from './cover'
 
 export type { Category }
 export { categoryLabels }
@@ -41,8 +40,6 @@ export type PostMeta = {
   category: Category
   coverImage: string
   score?: string
-  match?: MatchData
-  coverText?: CoverTextData
   instagramPostId?: string
   instagramAccount?: string
   featured: boolean
@@ -74,8 +71,6 @@ export function getAllPosts(): PostMeta[] {
         category: data.category ?? 'vesti',
         coverImage: data.coverImage ?? '',
         score: data.score ?? '',
-        match: data.match,
-        coverText: data.coverText,
         instagramPostId: data.instagramPostId ?? '',
         instagramAccount: data.instagramAccount ?? '',
         featured: data.featured ?? false,
@@ -141,8 +136,6 @@ export async function getPostBySlug(slug: string): Promise<Post | null> {
     category: data.category ?? 'vesti',
     coverImage: data.coverImage ?? '',
     score: data.score ?? '',
-    match: data.match,
-    coverText: data.coverText,
     instagramPostId: data.instagramPostId ?? '',
     instagramAccount: data.instagramAccount ?? '',
     featured: data.featured ?? false,

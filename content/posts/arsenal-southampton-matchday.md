@@ -9,10 +9,6 @@ excerptEn: "Southampton stand between Arsenal and the FA Cup semi-finals, but th
 titleDe: "Arsenal muss heute Abend Charakter zeigen"
 excerptDe: "Southampton steht zwischen Arsenal und dem FA-Cup-Halbfinale, doch dieses Spiel bedeutet mehr als nur den Einzug in die nächste Runde."
 coverImage: ""
-match:
-  opponent: southampton
-  competition: fa-kup
-  date: "2026-04-04"
 ---
 
 Ima utakmica koje nisu finale, ali ih osetis kao da nose gotovo istu tezinu. Upravo takav je Arsenalov vecerasnji duel sa Southamptonom u cetvrtfinalu FA kupa.

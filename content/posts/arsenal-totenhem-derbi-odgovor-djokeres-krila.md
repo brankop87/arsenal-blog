@@ -10,10 +10,6 @@ publishedAt: "2026-12-04T23:35:00+01:00"
 category: utakmice
 featured: true
 coverImage: ""
-match:
-  opponent: totenhem
-  competition: premijer-liga
-  date: "2026-12-06"
 ---
 
 Četiri remija zaredom, a svaki ostavi isti osećaj: mogli smo više. U Njukaslu 2:2, protiv Dortmunda 1:1, sa Sitijem opet 2:2, pa 1:1 na teškom gostovanju Brentfordu. Nismo izgubili prvo mesto, ali prednost se istopila na četiri boda. Još smo na vrhu. Samo, to više nije razlog da uzdahnemo i kažemo „dobro je“ — vreme je da ponovo počnemo da pobeđujemo.

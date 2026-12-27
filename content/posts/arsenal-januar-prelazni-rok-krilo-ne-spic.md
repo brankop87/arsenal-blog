@@ -10,15 +10,6 @@ publishedAt: "2026-12-27T18:30:00+01:00"
 category: vesti
 featured: true
 coverImage: ""
-coverText:
-  big:
-    sr: "1. 1."
-    en: "1 Jan"
-    de: "1. 1."
-  small:
-    sr: "otvara se prelazni rok"
-    en: "the window opens"
-    de: "das Transferfenster öffnet"
 ---
 
 Za koji dan kreće ono ludilo koje svi volimo i mrzimo u isto vreme. Prelazni rok se otvara 1. januara i traje do 1. februara, i do tada ćemo svako jutro kupiti po trojicu igrača, a uveče ih vratiti. Zato hajde da odmah, dok je glava hladna, kažemo šta ovom Arsenalu zaista treba.

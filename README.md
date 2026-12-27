@@ -88,29 +88,13 @@ Homepage sada po difoltu uzima najsveziji post kao glavni hero. `featured` polje
 ### Cover slika
 URL slike sa interneta u `coverImage`. Preporuceno: 1200x675px (16:9 format).
 
-Dozvoljeno je samo ono sto smemo da objavimo: nasa slika, ili slobodna fotografija (npr. Wikimedia Commons) sa imenom autora, licencom i datumom u tekstu. Agencijske, klupske i slike sa Instagrama ne idu, ni vestacki napravljene.
-
-Kad fotografije nema, `coverImage` ostaje `""`, a naslovna se crta iz podataka (sajt i slika za deljenje):
-
-```yaml
-score: "3:2"                   # golovi Arsenala prvi; u najavi se izostavlja
-match:
-  opponent: junajted           # kljuc iz src/lib/cover.ts (ime i boje kluba)
-  competition: premijer-liga   # premijer-liga, liga-sampiona, fa-kup...
-  date: "2026-12-20"
-  goals: "Tzolis, Inkapije, Haverc"
-  goalsIntl: "Tzolis, Hincapié, Havertz"   # za EN i DE
-  against: "Bruno Fernandeš 2"
-  againstIntl: "Bruno Fernandes 2"
-```
-
-Za vesti: `coverText` sa `big` i `small` (sr/en/de), primer je `arsenal-januar-prelazni-rok-krilo-ne-spic.md`. Novi protivnik se prvo doda u `src/lib/cover.ts`, inace build pada.
+Ako `coverImage` ostane prazan, sajt automatski koristi branded fallback cover.
 
 ### Slika pri deljenju linka
 
-Kad se link podeli (Viber, WhatsApp, Facebook, X), vidi se `coverImage`. Ako ga nema, tokom build-a se pravi ista naslovna u formatu 1200x630, posebno za SR, EN i DE.
+Kad se link podeli (Viber, WhatsApp, Facebook, X), vidi se `coverImage`. Ako ga nema, tokom build-a se pravi kartica 1200x630 sa naslovom, posebno za SR, EN i DE.
 
-- Post bez `match` i `coverText` dobija karticu sa naslovom teksta.
+- Za izvestaj sa utakmice dodaj u frontmatter `score: "3:2"`, sa golovima Arsenala na prvom mestu. EN kartica ispisuje `3-2`.
 - Izgled je u `src/app/share/[locale]/[slug]/route.tsx`, a metapodaci u `src/lib/shareImage.ts`.
 - `@fontsource` paketi moraju da ostanu na v5, jer v6 nema `.woff` koji `next/og` trazi.
 - Ako `npm` ili build padne sa `X509_STORE_add_cert`, za tu komandu iskljuciti promenljivu `NODE_USE_SYSTEM_CA`.

@@ -10,13 +10,6 @@ publishedAt: "2026-11-07T20:00:00+01:00"
 category: utakmice
 featured: true
 coverImage: ""
-score: "1:0"
-match:
-  opponent: hal
-  competition: premijer-liga
-  date: "2026-11-07"
-  goals: "Odegard"
-  goalsIntl: "Ødegaard"
 ---
 
 Nije ovo niz koji se meri samo golovima i lepim potezima. To je niz koji se meri time kako Arsenal podnosi pritisak, kako ulazi u duel i kako izgleda kad utakmica prestane da bude udobna. Dva-dva u Minhenu, pobeda nad Evertonom, trijumf na Enfildu, teško izboren trijumf u Pragu i večeras 1:0 protiv Hala. Pet različitih testova, a zajednički utisak sve jasniji: ova ekipa ume da bude neprijatna.

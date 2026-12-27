@@ -2,8 +2,8 @@
 
 ## 2026-12-27 - slika pri deljenju
 
-- Nasa naslovna (rezultat, strelci, boje protivnika) za 11 postova bez prave fotografije, na sajtu i pri deljenju (`src/lib/cover.ts`, `DesignedCover`).
-- Sklonjene tri slike iz maja 2026 (Gabrijel posle finala, ekipna, pehar): bez poznatog autora, iz pogresne sezone ili vestacki napravljene. Sklonjen Instagram prikaz uz najavu derbija.
+- Probane crtane naslovne sa rezultatom, vlasniku se nisu dopale i skinute su istog dana. Ne vracati; traze se prave fotografije.
+- Sklonjene tri slike iz maja 2026 (nepoznat autor, pogresna sezona, vestacki napravljena) i Instagram prikaz uz najavu derbija.
 - Sedam tekstova o Ligi sampiona prebaceno iz Utakmica u Takmicenja (Real, Lil, Napoli, Atletiko x3, finale sa PSG-om). Novi tekstovi o Ligi sampiona idu u `takmicenja`.
 - Postovi bez naslovne slike dobijaju karticu sa naslovom (i rezultatom, polje `score`) za deljenje linka, na SR/EN/DE.
 - Dodata `twitter:card` oznaka za velike slike.

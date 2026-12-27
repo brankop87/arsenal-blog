@@ -10,19 +10,6 @@ publishedAt: "2026-05-31T22:35:00+02:00"
 category: takmicenja
 featured: true
 coverImage: ""
-score: "1:1"
-match:
-  opponent: psg
-  competition: finale-lige-sampiona
-  date: "2026-05-30"
-  goals: "Haverc"
-  goalsIntl: "Havertz"
-  against: "Dembele"
-  againstIntl: "Dembélé"
-  note:
-    sr: "PSG 4:3 na penale"
-    en: "PSG won 4-3 on penalties"
-    de: "PSG 4:3 im Elfmeterschießen"
 ---
 
 Gorak ukus ostaje, nema tu sta da se glumi. PSG je 30. maja 2026. u Budimpesti uzeo drugu uzastopnu Ligu sampiona, i to posle 1:1 i 4:3 na penale protiv Arsenala. Ali isto tako ostaje i nesto drugo: osecaj da je Arsenal u finalu jos jednom pokazao zasto nije slucajno bez poraza stigao do poslednje stepenice i zasto ovaj tim vise niko ne moze da posmatra kao prolaznu pricu.
