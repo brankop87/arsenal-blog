@@ -8,6 +8,8 @@
     "start": "next start"
   },
   "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.1",
     "@vercel/analytics": "^2.0.1",
     "date-fns": "^3.6.0",
     "gray-matter": "^4.0.3",

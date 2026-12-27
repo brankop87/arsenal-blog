@@ -90,6 +90,15 @@ URL slike sa interneta u `coverImage`. Preporuceno: 1200x675px (16:9 format).
 
 Ako `coverImage` ostane prazan, sajt automatski koristi branded fallback cover.
 
+### Slika pri deljenju linka
+
+Kad se link podeli (Viber, WhatsApp, Facebook, X), vidi se `coverImage`. Ako ga nema, tokom build-a se pravi kartica 1200x630 sa naslovom, posebno za SR, EN i DE.
+
+- Za izvestaj sa utakmice dodaj u frontmatter `score: "3:2"`, sa golovima Arsenala na prvom mestu. EN kartica ispisuje `3-2`.
+- Izgled je u `src/app/share/[locale]/[slug]/route.tsx`, a metapodaci u `src/lib/shareImage.ts`.
+- `@fontsource` paketi moraju da ostanu na v5, jer v6 nema `.woff` koji `next/og` trazi.
+- Ako `npm` ili build padne sa `X509_STORE_add_cert`, za tu komandu iskljuciti promenljivu `NODE_USE_SYSTEM_CA`.
+
 ### Potpis autora
 Na kraju svakog teksta standardno dodaj:
 

@@ -10,6 +10,7 @@ publishedAt: "2026-12-12T15:00:00+01:00"
 category: utakmice
 featured: true
 coverImage: ""
+score: "2:4"
 ---
 
 Možda je baš ovo trebalo Arsenalu. Zvuči čudno posle 2:4 kod kuće, ali takav je utisak: da ova ekipa ponovo oseti šta znači snaga jačeg kluba i da opet naoštri sablju. Navikli smo poslednjih nedelja da se izvlačimo — bod ovde, gol iz prekida tamo, stativa protivnika u pravom trenutku. Protiv Reala nije moglo. U Ligi šampiona nema zezanja, i to smo u sredu naučili na najteži način.

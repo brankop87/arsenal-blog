@@ -10,6 +10,7 @@ publishedAt: "2026-12-15T20:00:00+01:00"
 category: utakmice
 featured: true
 coverImage: ""
+score: "4:1"
 ---
 
 Posle Reala smo napisali da je hladan tuš možda došao u pravo vreme. Četiri dana kasnije, Arsenal je dao odgovor: 4:1 protiv Bournemoutha na Emirejtsu, kraj niza od šest utakmica bez pobede i ponovo šest bodova prednosti na vrhu tabele. Nije sve bilo savršeno, i to ćemo reći. Ali ovo je bila prva utakmica posle dugo vremena u kojoj je Arsenal ličio na sebe — miran, siguran i nemilosrdan kada je trebalo.

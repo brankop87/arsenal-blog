@@ -1,6 +1,7 @@
 ﻿import type { Metadata } from 'next'
 import LocalizedBlogPostPage from '@/components/LocalizedBlogPostPage'
 import { getAllPosts, getPostBySlug, localizePost } from '@/lib/posts'
+import { getShareMetadata } from '@/lib/shareImage'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -20,11 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: {
       canonical: `/en/blog/${post.slug}`,
     },
-    openGraph: {
-      title: localized.title,
-      description: localized.excerpt,
-      ...(localized.coverImage && { images: [{ url: localized.coverImage }] }),
-    },
+    ...getShareMetadata(localized, 'en'),
   }
 }
 

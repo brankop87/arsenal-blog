@@ -10,6 +10,7 @@ publishedAt: "2026-12-06T21:00:00+01:00"
 category: utakmice
 featured: true
 coverImage: ""
+score: "1:1"
 ---
 
 Opet remi. I opet onaj isti osećaj posle poslednjeg zvižduka — da se Arsenal traži, a ne pronalazi. Totenhem 1:1, peti nerešen meč zaredom u svim takmičenjima, i bod koji smo morali da otimamo umesto da ga podignemo kao nešto što nam pripada. Nešto ovoj ekipi fali. To je očigledno. Možda protivnici ulaze jače u duele znajući da igraju protiv šampiona i da je ovo utakmica sezone za njih. Možda je stvar u nama. Šta god da je u pitanju, rešenje mora da pronađe Arteta.

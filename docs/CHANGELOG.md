@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-27 - slika pri deljenju
+
+- Postovi bez naslovne slike dobijaju karticu sa naslovom (i rezultatom, polje `score`) za deljenje linka, na SR/EN/DE.
+- Dodata `twitter:card` oznaka za velike slike.
+- Prvi tekst u rubrici Vesti posle aprila: `arsenal-januar-prelazni-rok-krilo-ne-spic`.
+
 ## 2026-12-02
 
 ### Subscribe / Newsletter

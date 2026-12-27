@@ -1,4 +1,5 @@
 ﻿import { getPostBySlug, getAllPosts, categoryLabels } from '@/lib/posts'
+import { getShareMetadata } from '@/lib/shareImage'
 import { getCategoryTheme, getFallbackCoverBackground } from '@/lib/postTheme'
 import { notFound } from 'next/navigation'
 import Navbar from '@/components/Navbar'
@@ -27,11 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: {
       canonical: `/blog/${post.slug}`,
     },
-    openGraph: {
-      title: post.title,
-      description: post.excerpt,
-      ...(post.coverImage && { images: [{ url: post.coverImage }] }),
-    },
+    ...getShareMetadata(post, 'sr'),
   }
 }
 
