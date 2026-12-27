@@ -1,13 +1,15 @@
-The final game of the season is here, and for the first time in what feels like forever it can be watched in peace. No more obsessive thoughts about who is missing, who is half-fit, what the line-up will look like, or what City or anyone else might be doing at the same time. At last, it can just be football.
+The final game of the season, and for the first time in I do not even know how long it can be watched in peace. No more of that familiar rewinding in your head about who is missing, who is carrying a knock, what line-up we are going out with, and what City or some third party will be doing at the same time. At last we can sit down and enjoy the football.
 
-The supporters, the players and everyone around the club have earned exactly this kind of ending to the league campaign. Clear heads, a full stadium and one evening where the focus can finally leave all the calculations behind and return to the sport itself.
+The fans, the players and the people around the club have all earned exactly this kind of ending to the league story. A clear head, full stands and an evening where, at least for a moment, nobody thinks about calculations, only about the ball and about what a team looks like when all the weight finally falls from its back.
 
-It will be fascinating to watch Arsenal fully unburdened. Not sleepy, not casual, but released. Sometimes that is when you see most clearly what a team truly is, when it is no longer playing against its own nerves as much as against the opponent in front of it.
+It will be really interesting to see Arsenal completely unburdened. Not sleepy, not sluggish, but released. Sometimes that is exactly when you see most clearly how much a team can really do, when it is no longer playing against its own nerves but only against the opponent.
 
-Mikel Arteta sounded like a man who could finally breathe when he spoke before the match. He said winning the title was "one of the best feelings I've ever had", and that mood seems to hang around the squad as well. The league job is done, the trophy is there, and now we get to see what a champion looks like when the shoulders finally drop.
+Mikel Arteta spoke before the match in the tone of a man who has finally caught his breath. He said that winning the title was "one of the best feelings I've ever had", and you can somehow feel that around the team as well. The job in the league is done, the trophy is there, and now it remains to be seen what a champion looks like when he is finally allowed to play without tension in his shoulders.
 
-On the other side, there are still side stories floating around, including the one about Eze and possible bonuses. Interesting as trivia, but ultimately irrelevant. The league has already delivered its verdict, and this game now belongs to enjoyment, applause and one more look at the team that dragged Arsenal back to the top after 22 years.
+On the other side, various stories are doing the rounds, including the one about Eze and some sort of bonuses. An interesting detail for passing conversation, but in essence completely irrelevant. The league has already had its say, and this is now an evening for enjoyment, for applause and for one more look at the team that managed to bring Arsenal back to the top after 22 years.
 
-There is no need to invent new drama where it no longer exists. This final league game is there to be watched with a full chest, to salute the team and to catch one more frame from a season that will live for a very long time.
+So there is no need to look for too many hidden angles, or for extra drama where there is none any more. The last match is there to be watched with full lungs, to salute the team and to catch one more frame of a season that will be remembered for a long time.
 
-Enjoy it, and we will talk again after the match to sum up the impressions.
+Enjoy it, and we will talk again after the match to sum up our impressions.
+
+_Author: B._

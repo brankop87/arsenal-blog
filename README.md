@@ -74,6 +74,8 @@ Paragraf teksta.
 _Autor: B._
 ```
 
+3. Obavezno dodaj pun prevod: `content/posts/en/<isti-slug>.md` i `content/posts/de/<isti-slug>.md` (u frontmatteru je dovoljan `title`). Bez njih EN i DE stranica prikazuju srpski tekst.
+
 ### Kategorije
 - `utakmice` - izvestaji sa utakmica
 - `treninzi` - sa treninga, povrede, forma

@@ -4,7 +4,7 @@ excerpt: "Chelsea je poveo vec u drugom minutu, ali su Havertz i Odegard doneli 
 titleEn: "Emirates comeback: Arsenal overturn Chelsea to make it three from three"
 excerptEn: "Chelsea struck in the second minute, but Havertz and Odegaard completed a 2-1 Arsenal comeback. Three wins from three is a fine start, with the season only just beginning."
 titleDe: "Comeback im Emirates: Arsenal dreht das Derby gegen Chelsea"
-excerptDe: "Chelsea traf bereits in der zweiten Minute, doch Havertz und Odegaard sorgten fuer Arsenals 2:1-Comeback. Drei Siege aus drei Spielen sind ein starker Start, aber die Saison hat gerade erst begonnen."
+excerptDe: "Chelsea traf bereits in der zweiten Minute, doch Havertz und Odegaard sorgten für Arsenals 2:1-Comeback. Drei Siege aus drei Spielen sind ein starker Start, aber die Saison hat gerade erst begonnen."
 date: "2026-09-06"
 publishedAt: "2026-09-06T22:15:00+02:00"
 category: utakmice

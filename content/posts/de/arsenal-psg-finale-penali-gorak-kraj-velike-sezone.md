@@ -27,3 +27,6 @@ Jetzt kommt die Pause, dann das neue Zusammenfinden, ein neuer Plan und das alte
 Bleibt bei uns, folgt weiter mit und abonniert, damit die wichtigsten Informationen direkt in eurem Posteingang landen.
 
 Genießt es, euer Cannon.
+
+
+_Autor: B._

@@ -4,7 +4,7 @@ excerpt: "Arsenal je najpre preziveo surovi test Sanderlenda za 2:0, a zatim sa 
 titleEn: "From chaos to control: Raya and Bruno at Sunderland, Dowman at Ipswich"
 excerptEn: "Arsenal first survived Sunderland's brutal test with a 2-0 win, then beat Ipswich 4-2 after heavy rotation. Raya, Bruno Guimaraes and 16-year-old Max Dowman defined two very different nights."
 titleDe: "Vom Chaos zur Kontrolle: Raya und Bruno in Sunderland, Dowman in Ipswich"
-excerptDe: "Arsenal ueberstand zuerst Sunderlands brutalen Test mit einem 2:0 und besiegte danach Ipswich nach grosser Rotation mit 4:2. Raya, Bruno Guimaraes und der 16-jaehrige Max Dowman praegten zwei voellig unterschiedliche Abende."
+excerptDe: "Arsenal überstand zuerst Sunderlands brutalen Test mit einem 2:0 und besiegte danach Ipswich nach großer Rotation mit 4:2. Raya, Bruno Guimaraes und der 16-jährige Max Dowman prägten zwei völlig unterschiedliche Abende."
 date: "2026-09-16"
 publishedAt: "2026-09-16T22:00:00+02:00"
 category: utakmice

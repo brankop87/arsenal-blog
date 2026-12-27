@@ -4,7 +4,7 @@ excerpt: "Arsenal je sezonu zatvorio pobedom od 2:1 protiv Crystal Palacea, bez 
 titleEn: "Season ends with a win: the trophy is finally home"
 excerptEn: "Arsenal closed the season with a 2-1 win over Crystal Palace, with no tension left in the legs, and then finally lifted the trophy that had been waiting 22 years to come home."
 titleDe: "Saisonende mit Sieg: Der Pokal ist endlich zu Hause"
-excerptDe: "Arsenal beendete die Saison mit einem 2:1 gegen Crystal Palace, ohne den ueblichen Druck in den Beinen, und hob danach endlich den Pokal hoch, der 22 Jahre auf seine Rueckkehr gewartet hatte."
+excerptDe: "Arsenal beendete die Saison mit einem 2:1 gegen Crystal Palace, ohne den üblichen Druck in den Beinen, und hob danach endlich den Pokal hoch, der 22 Jahre auf seine Rückkehr gewartet hatte."
 date: "2026-05-24"
 publishedAt: "2026-05-24T22:40:00+02:00"
 category: utakmice

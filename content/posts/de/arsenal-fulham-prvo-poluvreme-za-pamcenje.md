@@ -1,12 +1,16 @@
-Arsenal hat die Aufgabe sauber erledigt und mit 3:0 gewonnen, doch was am längsten im Kopf bleiben wird, ist eine erste Halbzeit, die man wirklich so nennen kann: erinnerungswürdig.
+---
+title: "Eine erste Halbzeit zum Erinnern: Arsenal erledigt Fulham mit 3:0"
+---
 
-Viktor Gyokeres hat vielleicht seine beste Halbzeit im Arsenal-Trikot gespielt: zwei Tore und eine Vorlage, dazu wieder der Beweis für etwas, das wir schon länger sagen. Wenn die Mitspieler seine Bewegungen rechtzeitig erkennen und der Ball früh genug zu ihm kommt, wirkt Arsenal sofort gefährlicher, direkter und viel lebendiger.
+Arsenal hat die Aufgabe sauber erledigt und überzeugend mit 3:0 gewonnen, doch was am längsten im Kopf bleiben wird, ist die erste Halbzeit, die wirklich zum Erinnern war.
 
-Auch Bukayo Saka hatte großen Anteil daran. Ein Tor, eine Vorlage und die starke Verbindung mit Gyokeres gaben Arsenal einen Rhythmus, den Fulham nicht halten konnte. Wenn diese beiden auf derselben Welle sind, bekommt der Angriff sofort eine andere Dimension.
+Viktor Gyökeres hat vielleicht seine beste Halbzeit gespielt, seit er das Arsenal-Trikot trägt: zwei Tore und eine Vorlage, dazu ein weiterer Beweis für das, worüber wir schon länger reden. Wenn die Mitspieler seinen Bewegungen folgen und der Ball rechtzeitig zu ihm kommt, wirkt Arsenal sofort gefährlicher, direkter und viel lebendiger.
 
-Ein besonderer Pluspunkt geht außerdem an Skelly im Mittelfeld. Er brachte Frische, stand stark auf den Beinen und zeigte, dass ihm diese Rolle sehr gut liegt. Es fehlt noch an Erfahrung und an einer längeren Serie großer Spiele, aber das Material ist mehr als deutlich sichtbar.
+Riesigen Einfluss hatte auch Bukayo Saka. Ein Tor, eine Vorlage und die hervorragende Verbindung mit Gyökeres gaben Arsenal einen Rhythmus, dem der Gegner nicht standhalten konnte. Wenn diese beiden auf derselben Welle sind, bekommt der Angriff eine völlig andere Dimension.
 
-Arsenal hat heute genau das getan, was die Fans in solchen Spielen schon viel zu lange sehen wollten: ohne Angst angegriffen, die richtigen Spieler verbunden und die Partie ohne Drama beendet.
+Ein besonderer Pluspunkt geht auch an Lewis-Skelly im Mittelfeld. Er brachte Frische, stand stark auf den Beinen und zeigte, dass ihm diese Rolle richtig gut liegt. Es fehlt ihm noch an Erfahrung und an mehr großen Spielen in Serie, aber das Material ist da und mehr als deutlich zu sehen.
+
+Arsenal hat heute Abend das getan, worauf die Fans bei solchen Spielen schon viel zu lange warten: ohne Angst angegriffen, die richtigen Leute verbunden und die Partie ohne Drama beendet.
 
 Die ausführliche Analyse folgt, sobald sich der erste Adrenalinschub gelegt hat.
 

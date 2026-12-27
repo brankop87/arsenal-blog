@@ -1,0 +1,25 @@
+---
+title: "Krise bei den Gunners: das fünfte Remis in Folge und ein Arsenal auf der Suche nach sich selbst"
+---
+
+Wieder ein Remis. Und wieder dasselbe Gefühl nach dem Schlusspfiff: dass Arsenal sich sucht und nicht findet. 1:1 gegen Tottenham, das fünfte Unentschieden in Folge in allen Wettbewerben, und ein Punkt, den wir uns erkämpfen mussten, statt ihn mitzunehmen wie etwas, das uns gehört. Irgendetwas fehlt dieser Mannschaft. Das ist offensichtlich. Vielleicht gehen die Gegner härter in die Zweikämpfe, weil sie wissen, dass sie gegen den Meister spielen und dass es für sie das Spiel der Saison ist. Vielleicht liegt es an uns. Was auch immer es ist, die Lösung muss Arteta finden.
+
+Das Derby begann so, wie wir es befürchtet hatten. Wir hatten Phasen, in denen wir die erste Halbzeit beherrschten, und dann schickte Kudus Tottenham in der 37. Minute mit einem akrobatischen Abschluss nach einer Flanke von Robertson mit einer Führung in die Pause. Kurz vor der Halbzeit wurde Calafiori noch ein Tor wegen Abseits aberkannt. Raya hielt uns im Laufe des Spiels gegen Tonali und Maddison im Spiel, und ohne ihn hätte die Geschichte viel hässlicher werden können. Die Antwort kam erst in der 74. Minute, und zwar nach einem Standard: Rice schlug einen glänzenden Freistoß, und Gabriel köpfte Arsenal zurück ins Spiel. Rice und die Freistöße, wieder einmal. Nicht alle Gewohnheiten sind verschwunden.
+
+Seien wir trotzdem ehrlich: Dieser Punkt war nicht nur eine Frage des Charakters. Nur wenige Minuten nach unserem Ausgleich traf Porro den Pfosten und dann die Latte, und wäre der Ball da reingegangen, würden wir jetzt einen ganz anderen Text schreiben. Das Glück war diesmal auf unserer Seite, und zwar das ganze Wochenende. City kassierte am Samstag in Brentford kurz vor Schluss ein Tor und kam nicht über ein 1:1 hinaus, Liverpool verlor an der Stamford Bridge 0:3 gegen Chelsea. Irgendwie passte alles zusammen, ein Derbysieg hätte sechs Punkte Vorsprung bedeutet, und Arsenal hat es nicht genutzt. Wir sind bei vier geblieben. Wir stehen oben, und das ist gut, aber so ein Wochenende lässt man nicht liegen.
+
+## Wo ist die Schärfe geblieben?
+
+Auf den Flügeln dasselbe Bild wie in den Wochen zuvor. Madueke war wieder lau: ohne echte Entschlossenheit im Zweikampf, ohne diesen Durchbruch, nach dem ein Abwehrblock auseinanderfällt. Ein Flügelspieler muss in Arsenals System eine Bedrohung sein, und das ist er im Moment nicht, so schwer es uns auch fällt, das zu sagen. Auch Havertz brachte nicht, was nötig war. Er begann als Stürmer und blieb zahm, ohne die Schärfe, die es gegen eine Mannschaft brauchte, die in jeden Kontakt ging. Genau diese Schärfe, wegen der die Gegner uns gefürchtet haben, beginnt langsam zu fehlen.
+
+Der Unterschied war zu spüren, als Arteta in der 62. Minute dreifach wechselte und Gyökeres, Merino und Hincapié brachte. Gyökeres zwang Kinsky bald zu einer Parade, aber noch wichtiger: Er brachte das, was bis dahin gefehlt hatte, einen Stürmer, der die Innenverteidiger schiebt, den Kontakt sucht und keinen Ball aufgibt. Meiner Meinung nach war gerade er der Spieler, der uns den Titel gebracht hat, und jetzt ist er der Mann, der dieses Arsenal wachrütteln kann. Egal, was für einen Tag er hat, er muss auf dem Platz stehen.
+
+Und dann kam in der 70. Minute Max Dowman für Madueke, und plötzlich sahen die Bälle, die er berührte, gefährlicher aus. Seine Arbeit im Strafraum von Tottenham öffnete die Situation, aus der Gyökeres auf Kinsky schoss. Er ist sechzehn, und niemand verlangt, dass wir ihm die Saison aufladen. Aber wenn ein Junge in einem Derby entschlossener wirkt als der Flügelspieler, der den Unterschied machen soll, dann ist das eine Botschaft. Man muss ihn einsetzen, und sei es nur in Dosen.
+
+Arteta spielte nach dem Spiel keine Zufriedenheit vor. [Er sagte](https://sports.yahoo.com/soccer/articles/lost-one-game-arteta-responds-193400998.html), sie hätten sich auf drei Punkte vorbereitet, und an den Gesichtern der Spieler sehe man, dass sie keinen Punkt feiern. Er gab auch zu, was wir alle gesehen haben: dass der Mannschaft Gefahr fehlte, besonders über bestimmte Positionen. Aber er erinnerte sofort auch an die andere Seite der Geschichte: Seit dem Community Shield im August hat Arsenal nur ein einziges Spiel verloren. „Nennt mir eine Mannschaft in Europa, die das geschafft hat?“ Da ist etwas Wahres dran, diese Mannschaft zerfällt nicht. Aber eine Serie ohne Niederlage ist nicht dasselbe wie eine Siegesserie, und fünf Remis in Folge lassen sich nicht allein damit erklären, dass es für alle schwerer geworden ist zu gewinnen.
+
+Es ist nicht verloren, und das ist gut. Wir sind zurückgekommen, wie es diese Mannschaft immer tut. Nur muss es besser werden. Und eine Verschnaufpause gibt es praktisch nicht: Schon am Mittwoch, dem 9. Dezember, um 21 Uhr deutscher Zeit kommt am sechsten Spieltag der Champions League Real Madrid ins Emirates. Eine bessere Gelegenheit, die Remisserie zu beenden, gibt es nicht. Und keinen größeren Test.
+
+Wir stehen oben. Gefunden haben wir uns noch nicht. Am Mittwoch ist es Zeit. COYG.
+
+_Autor: B._

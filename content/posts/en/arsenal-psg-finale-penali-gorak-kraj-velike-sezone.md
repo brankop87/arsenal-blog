@@ -27,3 +27,6 @@ Now comes the break, then the regrouping, a new plan and the same old target. We
 Stay with us, follow along and subscribe so the most important updates arrive straight in your inbox.
 
 Enjoy it, your Cannon.
+
+
+_Author: B._

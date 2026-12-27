@@ -1,0 +1,25 @@
+---
+title: "Debakel im Emirates – kam es zur richtigen Zeit?"
+---
+
+Vielleicht hat Arsenal genau das gebraucht. Das klingt nach einem 2:4 zu Hause seltsam, aber das ist der Eindruck: dass diese Mannschaft wieder spüren musste, was die Kraft eines stärkeren Klubs bedeutet, und dass sie den Säbel neu schärfen muss. In den letzten Wochen haben wir uns daran gewöhnt, uns irgendwie herauszuwinden: ein Punkt hier, ein Tor nach einem Standard da, ein Pfostentreffer des Gegners im richtigen Moment. Gegen Real ging das nicht. In der Champions League gibt es keine Spielchen, und das haben wir am Mittwoch auf die härteste Art gelernt.
+
+Das Spiel war vorbei, bevor es richtig begonnen hatte. Mbappé traf nach weniger als zwei Minuten, Diomande erhöhte in der vierten Minute nach einem Vorstoß von Camavinga auf 0:2, und das Emirates verstummte. Ødegaard brachte in der 13. Minute mit einem schönen, flachen Schuss die Hoffnung zurück, aber sechs Minuten später tat Mbappé das, weswegen man über ihn als den Besten der Welt spricht: Er nahm den Ball im Zentrum an, drehte sich um Konsa und hämmerte ihn ins lange Eck. Es war sein 78. Tor in der Champions League, womit er Messis Rekord für die meisten Tore in diesem Wettbewerb vor dem 28. Geburtstag brach. Dieses Talent hat sich geholt, was ihm zusteht, und da gibt es nicht viel hinzuzufügen.
+
+Was wehtut: Wir sind zurückgekommen und dann wieder gefallen. Gyökeres verkürzte in der 38. Minute per Kopf nach einer Ecke von Rice auf 2:3, und dann kassierten wir in der Nachspielzeit der ersten Halbzeit das dümmste Tor, das man sich vorstellen kann: eine Ecke, die wir nicht klären, Gewühl im Fünfmeterraum und Bellingham, der den Ball ins Netz drückt. Vier Gegentore in einer Halbzeit. Real hat als Mannschaft überragend gespielt und den Sieg verdient, aber uns fehlte vielleicht auch ein bisschen Glück für ein engeres Ergebnis. Dowman traf in den letzten Sekunden den Pfosten, Timber hatte eine Chance im Eins-gegen-eins, und Raya verhinderte kurz vor Schluss mit einer glänzenden Parade Mbappés Hattrick. Die zweite Halbzeit haben wir mit 0:0 geholt, falls das irgendein Trost ist. Ist es nicht.
+
+Arteta lief nach dem Spiel nicht vor der Wahrheit davon. [Er sagte](https://www.arsenal.com/news/every-word-from-artetas-post-real-madrid-press-conference-a0j336W1tZIk), es sei „von Anfang an ein wirklich seltsames Spiel“ gewesen und man könne sich unmöglich vorstellen, nach fünf Minuten 0:2 zurückzuliegen. Über Mbappé sagte er, er sei wahrscheinlich der einzige Spieler der Welt, der das könne, was er getan hat. Auf die Frage, ob wir mit Real mithalten können, antwortete er mit Ja, und davon sei er vollkommen überzeugt. Bei TNT gab er auch das Wichtigste zu: Die Zahl der Gegentore mache uns das Leben sehr, sehr schwer. Das ist der Kern. Eine Mannschaft, die für ihre Abwehr bekannt war, kassiert jetzt Tore, von denen wir vergessen hatten, dass es sie gibt.
+
+## Die schwarze Serie muss am Sonntag enden
+
+Sechs Spiele in Folge ohne Sieg, zum ersten Mal seit November 2019 und der Zeit von Unai Emery. Der letzte Sieg war der gegen Hull am 7. November. Das ist kein schlechter Moment mehr, das ist eine Serie, die eine Antwort verlangt. In der Champions League sind wir Neunter, Real steht mit sechs Siegen aus sechs Spielen bereits im Achtelfinale, aber Europa kann jetzt warten. Am Sonntag kommt Bournemouth ins Emirates, und dieses Spiel müssen wir gewinnen, egal wie.
+
+Meiner Meinung nach ist es Zeit, dass eine Sache in Artetas Kopf ankommt: Gyökeres muss alles auseinandernehmen dürfen. Er hat auch gegen Real getroffen, und er muss der erste Ball im Angriff sein, nicht die Lösung für die letzte halbe Stunde. Und die Offensivspieler um ihn herum müssen die Freiheit bekommen, ihr Talent zu zeigen, statt zu spielen, als hätte ihnen jemand die Beine zusammengebunden. Als die Fans in der ersten Halbzeit nach einer weiteren kurz ausgeführten Ecke pfiffen, war das kein Hass auf die Mannschaft, es war ein Schrei nach ein wenig Mut. Als Rice sich den Ball nahm und ihn in den Strafraum brachte, traf Gyökeres.
+
+Auf den Flügeln ist das Problem dasselbe geblieben. Madueke und Tzolis sind vorerst nicht gut genug für dieses Niveau. Tzolis hatte in der 63. Minute eine Chance und vergab, Madueke verpasste es wenig später zu schießen, als er es hätte tun müssen. Und Alternativen haben wir, ehrlich gesagt, nicht viele. Eze kann brillant sein, aber manchmal wirkt er, als hätte er keine Lust zu spielen. Dowman hat gezeigt, dass der Ball bei ihm gefährlicher wird, und der Pfostentreffer in den letzten Sekunden bestätigt das, aber er ist sechzehn. Vor ihm liegt eine große Zukunft, und genau deshalb müssen wir auf ihn aufpassen, damit er nicht jung ausbrennt. Wir können die Saison nicht auf seine Schultern laden.
+
+Vielleicht wird man eines Tages über diesen Abend sagen, dass er der Wendepunkt war. Dass die kalte Dusche von Real das war, was diese Mannschaft zum Aufwachen brauchte. Aber das hängt nur davon ab, was jetzt folgt. Am Sonntag, gegen Bournemouth, gibt es keine Erklärungen mehr.
+
+Der Säbel muss geschärft werden. Sofort. COYG.
+
+_Autor: B._

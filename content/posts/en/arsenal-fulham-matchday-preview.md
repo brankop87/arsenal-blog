@@ -1,11 +1,15 @@
-﻿After the European tension against Atleti, Arsenal return to Premier League duty in a game that may not carry the glamour of a semi-final but still demands total seriousness. Fulham are not the sort of opponent who simply move aside, and Arsenal no longer have the luxury of gifting anyone rhythm, comfort or points.
+---
+title: "Arsenal ahead of Fulham: a night with no room to relax"
+---
 
-This is not only about getting a win. It is about the response of a team that must show it can shift from Europe to the league without losing focus and without the tight, anxious energy that has hurt Arsenal sides in previous Aprils.
+After the European toughness and nerves against Atleti, Arsenal return to the Premier League in a game that may not carry the glamour of a semi-final on paper, but given the weight of the points it very much demands seriousness. Fulham are not the sort of opponent who simply move aside, and Arsenal no longer have the luxury of gifting anyone breathing space, rhythm or points.
 
-Bukayo Saka changes the tone of every Arsenal attack, and when he is paired with a striker who attacks space without hesitation, everything starts to look more direct. That is why so many eyes will again be on how quickly the midfield can find Gyokeres and whether Arsenal have the courage to strike when the opening appears instead of recycling the ball one pass too many.
+This is not only about getting a win. It is about the reaction of a team that must show it can shift its focus from Europe to the league without a drop in energy, and without that April tightness which has been known to eat up even better generations than this one.
 
-Fulham can punish any side that enters a match softly or too sure of itself. That makes the key to this one simple: Arsenal must play like a team that know games like this are part of what builds a title. Nothing gets done on reputation alone.
+Bukayo Saka's presence changes the tone of every Arsenal attack, and when you add a striker who attacks space without waiting, everything immediately looks more direct. That is exactly why many eyes will again be on how early the midfield can find Gyökeres, and on whether Arsenal have the courage not to pass the ball around endlessly, but to strike when the space opens up.
 
-If the home side catch their rhythm early, connect the wings with the middle and refuse to let the opponent breathe, this can be another Emirates night where Arsenal finally play with the handbrake released. And when that happens, very few teams on the island look comfortable across from them.
+Fulham can punish any side that enters a match softly or too sure of itself. That makes the key to this one simple: Arsenal must play like a team that knows games like this also build a title. No thinking that the job will get done by itself.
+
+If the home side catch their rhythm early, connect the wings with the middle and refuse to let the opponent breathe in peace, this can be a night when the Emirates once again watches Arsenal with the handbrake off. And when that happens, hardly anyone on the island looks comfortable across from them.
 
 _Author: B._
