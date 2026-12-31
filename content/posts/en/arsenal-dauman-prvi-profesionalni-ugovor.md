@@ -10,7 +10,7 @@ The club have [announced](https://www.arsenal.com/news/max-dowman-signs-long-ter
 
 He has been with us since he was eight. In March, against Everton, he became the youngest scorer in Premier League history, and in May the youngest champion too. Before that he played in the Champions League at fifteen, younger than anyone before him.
 
-This season he [scored twice against Ipswich](/en/blog/arsenal-sunderland-ipswich-raya-bruno-dowman) in the Carabao Cup in September, and on Sunday [at Selhurst](/en/blog/arsenal-kristal-palas-1-1-djokeres-mrvice) he made his first league start of the season. Last night at Fulham he came on for Madueke in the 77th minute.
+This season he [scored twice against Ipswich](/en/blog/arsenal-sunderland-ipswich-raya-bruno-dowman) in the Carabao Cup in September, and on Sunday [at Selhurst](/en/blog/arsenal-kristal-palas-1-1-djokeres-mrvice) he made his first league start of the season. Last night [at Fulham](/en/blog/arsenal-fulam-2-1-pojas-za-spasavanje) he came on for Madueke in the 77th minute.
 
 What I liked most is what he said after signing. "My aims now are solidifying my spot, but also most importantly making history with the team," he [told](https://www.arsenal.com/news/dowman-aims-to-keep-making-history-after-crazy-start-aMWQe6S16OKt) the club website. He also thanked his parents for the long drives and the early mornings. His head seems to be in the right place.
 

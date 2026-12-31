@@ -24,6 +24,6 @@ Up front, everyone sees Havertz again. He scored at Selhurst and nobody is takin
 
 Arteta, don't be stubborn. Play him from the first minute, not from the 86th.
 
-City have spilled theirs. It is up to us not to spill ours too. COYG.
+City have spilled theirs. It is up to us not to spill ours too. COYG. How it ended, you can read in the [report from Craven Cottage](/en/blog/arsenal-fulam-2-1-pojas-za-spasavanje).
 
 _Author: B._

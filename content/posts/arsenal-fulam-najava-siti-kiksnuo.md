@@ -34,6 +34,6 @@ U špicu svi opet vide Haverca. Dao je gol na Selherstu i to mu niko ne osporava
 
 Arteta, ne budi tvrdoglav. Pusti ga od prvog minuta, ne od 86.
 
-Siti je svoje prosuo. Na nama je da ne prospemo i mi. COYG.
+Siti je svoje prosuo. Na nama je da ne prospemo i mi. COYG. Kako se završilo, pročitajte u [izveštaju sa Krejven Kotidža](/blog/arsenal-fulam-2-1-pojas-za-spasavanje).
 
 _Autor: B._

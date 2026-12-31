@@ -24,6 +24,6 @@ Im Sturm sehen alle wieder Havertz. Er hat im Selhurst Park getroffen, das nimmt
 
 Arteta, sei nicht stur. Bring ihn von der ersten Minute an, nicht erst ab der 86.
 
-City hat seine Punkte verschüttet. Jetzt liegt es an uns, es nicht auch zu tun. COYG.
+City hat seine Punkte verschüttet. Jetzt liegt es an uns, es nicht auch zu tun. COYG. Wie es ausging, steht im [Bericht aus dem Craven Cottage](/de/blog/arsenal-fulam-2-1-pojas-za-spasavanje).
 
 _Autor: B._

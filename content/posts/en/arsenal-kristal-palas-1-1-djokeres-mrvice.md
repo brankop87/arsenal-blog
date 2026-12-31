@@ -26,7 +26,7 @@ Earlier today I wrote that we [need a winger](/en/blog/arsenal-januar-prelazni-r
 
 So that's that, a draw. Hats off to Crystal Palace and their manager Thomas Frank, who fills everyone around him with confidence. They are second from bottom, and they fought as if they were playing for the title.
 
-And we go home. We play a team from the bottom of the Premier League, and instead of improving our goal difference, we dither. And let it be known, this is the worst defence in the league, with 39 goals conceded. We managed one. We are top, but tonight we showed that right now we do not belong there. Things have to change, and quickly: on Wednesday, 30 December, we are away at Fulham, kick-off 19:30 UK time.
+And we go home. We play a team from the bottom of the Premier League, and instead of improving our goal difference, we dither. And let it be known, this is the worst defence in the league, with 39 goals conceded. We managed one. We are top, but tonight we showed that right now we do not belong there. Things have to change, and quickly: on Wednesday, 30 December, we are [away at Fulham](/en/blog/arsenal-fulam-2-1-pojas-za-spasavanje), kick-off 19:30 UK time.
 
 COYG.
 

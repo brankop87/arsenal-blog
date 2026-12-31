@@ -37,7 +37,7 @@ Danas sam već pisao da nam u januaru [treba krilo](/blog/arsenal-januar-prelazn
 
 To je to, remi. Svaka čast Kristal Palasu i njihovom treneru Tomasu Frenku, koji uliva poverenje svima oko sebe. Oni su pretposlednji, a borili su se kao da igraju za titulu.
 
-A mi idemo kući. Igramo sa dnom Premijer lige i umesto da popravljamo gol-razliku, mi se kanimo. I da se zna, ovo je najgora odbrana lige, 39 primljenih golova. Mi smo joj dali jedan. Prvi smo, ali smo večeras pokazali da nam trenutno nije mesto tu. Mora da se menja, i to brzo: već u sredu, 30. decembra, od 20.30 gostujemo Fulamu.
+A mi idemo kući. Igramo sa dnom Premijer lige i umesto da popravljamo gol-razliku, mi se kanimo. I da se zna, ovo je najgora odbrana lige, 39 primljenih golova. Mi smo joj dali jedan. Prvi smo, ali smo večeras pokazali da nam trenutno nije mesto tu. Mora da se menja, i to brzo: već u sredu, 30. decembra, od 20.30 [gostujemo Fulamu](/blog/arsenal-fulam-2-1-pojas-za-spasavanje).
 
 COYG.
 

@@ -20,7 +20,7 @@ Klub je [objavio](https://www.arsenal.com/news/max-dowman-signs-long-term-profes
 
 Kod nas je od osme godine. U martu je protiv Evertona postao najmlađi strelac u istoriji Premijer lige, a u maju i najmlađi prvak. Pre toga je sa petnaest zaigrao u Ligi šampiona, mlađi od svih pre njega.
 
-Ove sezone je u septembru [dao dva gola Ipsviču](/blog/arsenal-sunderland-ipswich-raya-bruno-dowman) u Liga kupu, a u nedelju je [na Selherstu](/blog/arsenal-kristal-palas-1-1-djokeres-mrvice) prvi put ove sezone počeo ligaški meč. Sinoć je kod Fulama ušao u 77. minutu umesto Maduekea.
+Ove sezone je u septembru [dao dva gola Ipsviču](/blog/arsenal-sunderland-ipswich-raya-bruno-dowman) u Liga kupu, a u nedelju je [na Selherstu](/blog/arsenal-kristal-palas-1-1-djokeres-mrvice) prvi put ove sezone počeo ligaški meč. Sinoć je [kod Fulama](/blog/arsenal-fulam-2-1-pojas-za-spasavanje) ušao u 77. minutu umesto Maduekea.
 
 Meni se najviše dopalo šta je rekao posle potpisa. Za klupski sajt [kaže](https://www.arsenal.com/news/dowman-aims-to-keep-making-history-after-crazy-start-aMWQe6S16OKt) da hoće da učvrsti svoje mesto u ekipi, a pre svega da pravi istoriju sa timom. Zahvalio je i roditeljima na dugim vožnjama i ranom ustajanju zbog treninga. Glava mu je, izgleda, na mestu.
 

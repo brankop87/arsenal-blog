@@ -10,7 +10,7 @@ Der Klub hat nur [mitgeteilt](https://www.arsenal.com/news/max-dowman-signs-long
 
 Er ist seit seinem achten Lebensjahr bei uns. Im März wurde er gegen Everton zum jüngsten Torschützen in der Geschichte der Premier League und im Mai auch zum jüngsten Meister. Davor spielte er mit fünfzehn in der Champions League, jünger als alle vor ihm.
 
-In dieser Saison [traf er im September doppelt gegen Ipswich](/de/blog/arsenal-sunderland-ipswich-raya-bruno-dowman) im Ligapokal, und am Sonntag stand er [im Selhurst Park](/de/blog/arsenal-kristal-palas-1-1-djokeres-mrvice) zum ersten Mal in dieser Saison in der Liga in der Startelf. Gestern Abend kam er bei Fulham in der 77. Minute für Madueke.
+In dieser Saison [traf er im September doppelt gegen Ipswich](/de/blog/arsenal-sunderland-ipswich-raya-bruno-dowman) im Ligapokal, und am Sonntag stand er [im Selhurst Park](/de/blog/arsenal-kristal-palas-1-1-djokeres-mrvice) zum ersten Mal in dieser Saison in der Liga in der Startelf. Gestern Abend kam er [bei Fulham](/de/blog/arsenal-fulam-2-1-pojas-za-spasavanje) in der 77. Minute für Madueke.
 
 Am besten hat mir gefallen, was er nach der Unterschrift gesagt hat. Der Klub-Website [sagte er](https://www.arsenal.com/news/dowman-aims-to-keep-making-history-after-crazy-start-aMWQe6S16OKt), er wolle seinen Platz festigen, vor allem aber mit der Mannschaft Geschichte schreiben. Er dankte auch seinen Eltern für die langen Fahrten und das frühe Aufstehen. Der Kopf sitzt offenbar am richtigen Fleck.
 

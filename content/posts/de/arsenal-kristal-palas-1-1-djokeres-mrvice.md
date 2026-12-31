@@ -26,7 +26,7 @@ Heute habe ich schon geschrieben, dass wir im Januar [einen Flügelspieler brauc
 
 Das war es also, ein Remis. Hut ab vor Crystal Palace und ihrem Trainer Thomas Frank, der allen um sich herum Vertrauen gibt. Sie sind Vorletzter und haben gekämpft, als ginge es um den Titel.
 
-Und wir fahren nach Hause. Wir spielen gegen ein Team aus dem Tabellenkeller der Premier League, und statt unser Torverhältnis zu verbessern, zaudern wir. Und damit es jeder weiß: Das ist die schlechteste Abwehr der Liga, 39 Gegentore. Wir haben ihr eines eingeschenkt. Wir sind Erster, aber heute haben wir gezeigt, dass wir da im Moment nicht hingehören. Es muss sich etwas ändern, und zwar schnell: Schon am Mittwoch, dem 30. Dezember, spielen wir um 20.30 Uhr bei Fulham.
+Und wir fahren nach Hause. Wir spielen gegen ein Team aus dem Tabellenkeller der Premier League, und statt unser Torverhältnis zu verbessern, zaudern wir. Und damit es jeder weiß: Das ist die schlechteste Abwehr der Liga, 39 Gegentore. Wir haben ihr eines eingeschenkt. Wir sind Erster, aber heute haben wir gezeigt, dass wir da im Moment nicht hingehören. Es muss sich etwas ändern, und zwar schnell: Schon am Mittwoch, dem 30. Dezember, spielen wir um 20.30 Uhr [bei Fulham](/de/blog/arsenal-fulam-2-1-pojas-za-spasavanje).
 
 COYG.
 
